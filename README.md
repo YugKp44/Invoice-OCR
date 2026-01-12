@@ -1,0 +1,256 @@
+# OCR Pipeline - Modular Function-Based Implementation
+
+A refactored, single-codebase OCR pipeline that replaces the microservices architecture.
+
+## Overview
+
+This pipeline processes documents (PDFs, images) to extract structured data using:
+- **Rule-based extraction** (no ML)
+- **Deterministic processing** (reproducible results)
+- **In-memory execution** (no intermediate file I/O)
+
+## Directory Structure
+
+```
+ocr_pipeline/
+│
+├── __init__.py          # Package exports
+├── pipeline.py          # Main orchestrator
+├── types.py             # Data type definitions
+│
+├── ocr.py               # OCR + tokenization
+├── layout.py            # Layout block detection
+├── sections.py          # Document section detection
+├── candidates.py        # Rule-based field extraction
+├── scoring.py           # Candidate ranking
+├── validation.py        # Constraint validation
+├── semantics.py         # Business role attribution
+├── assembly.py          # Final document construction
+│
+├── example.py           # Usage examples
+│
+└── utils/
+    ├── __init__.py
+    ├── geometry.py      # Bounding box operations
+    ├── text.py          # Text normalization
+    └── debug.py         # Logging and tracing
+```
+
+## Quick Start
+
+### Basic Usage
+
+```python
+from ocr_pipeline import run_pipeline
+
+result = run_pipeline("invoice.pdf")
+print(result.document.to_json())
+```
+
+### With Configuration
+
+```python
+from ocr_pipeline import run_pipeline, PipelineConfig
+
+config = PipelineConfig(
+    debug=True,                # Verbose logging
+    dump_intermediates=True,   # Save intermediate outputs
+    trace_rejections=True,     # Log rejection reasons
+    trace_decisions=True       # Log decision paths
+)
+
+result = run_pipeline("invoice.pdf", config)
+```
+
+### Command Line
+
+```bash
+# Basic usage
+python -m ocr_pipeline.pipeline invoice.pdf
+
+# With debug output
+python -m ocr_pipeline.pipeline invoice.pdf --debug
+
+# Save to file
+python -m ocr_pipeline.pipeline invoice.pdf -o output.json
+
+# Full tracing
+python -m ocr_pipeline.pipeline invoice.pdf --debug --trace-rejections --trace-decisions
+```
+
+## Pipeline Flow
+
+```
+INPUT FILE (PDF/Image)
+        │
+        ▼
+┌───────────────────┐
+│    1. OCR         │  Extract raw text tokens with bounding boxes
+│    (ocr.py)       │  Output: OCRResult
+└───────────────────┘
+        │
+        ▼
+┌───────────────────┐
+│  2. LAYOUT        │  Group tokens into layout blocks
+│  (layout.py)      │  Output: LayoutResult
+└───────────────────┘
+        │
+        ▼
+┌───────────────────┐
+│  3. SECTIONS      │  Detect document sections (header, party info, etc.)
+│  (sections.py)    │  Output: SectionResult
+└───────────────────┘
+        │
+        ▼
+┌───────────────────┐
+│  4. CANDIDATES    │  Extract field candidates using regex patterns
+│  (candidates.py)  │  Output: CandidateResult
+└───────────────────┘
+        │
+        ▼
+┌───────────────────┐
+│  5. SCORING       │  Rank candidates (advisory only)
+│  (scoring.py)     │  Output: List[ScoredCandidate]
+└───────────────────┘
+        │
+        ▼
+┌───────────────────┐
+│  6. VALIDATION    │  Apply constraint-based validation
+│  (validation.py)  │  Output: List[ValidatedCandidate]
+└───────────────────┘
+        │
+        ▼
+┌───────────────────┐
+│  7. SEMANTICS     │  Assign business roles (seller/buyer, etc.)
+│  (semantics.py)   │  Output: SemanticResult
+└───────────────────┘
+        │
+        ▼
+┌───────────────────┐
+│  8. ASSEMBLY      │  Build final document output
+│  (assembly.py)    │  Output: FinalDocument
+└───────────────────┘
+        │
+        ▼
+    JSON OUTPUT
+```
+
+## Output Format
+
+```json
+{
+  "job_id": "abc123",
+  "source_file": "invoice.pdf",
+  "parties": {
+    "SELLER": {
+      "name": "ABC Company Ltd",
+      "gstin": "29AABCU9603R1ZM",
+      "address": "123 Main St, City"
+    },
+    "BUYER": {
+      "name": "XYZ Corp",
+      "gstin": "27AABCT1234D1ZM"
+    },
+    "INVOICE": {
+      "invoice_number": "INV-2024-001",
+      "invoice_date": "15/01/2024"
+    },
+    "TOTALS": {
+      "subtotal": "10,000.00",
+      "cgst": "900.00",
+      "sgst": "900.00",
+      "grand_total": "11,800.00"
+    }
+  },
+  "entities": [...],
+  "tables": [...],
+  "metadata": {
+    "pipeline_version": "1.0.0",
+    "processing_timestamp": "2024-01-15T10:30:00"
+  }
+}
+```
+
+## Candidate Types
+
+The pipeline extracts these candidate types:
+
+| Type | Examples | Patterns |
+|------|----------|----------|
+| DATE | 15/01/2024, Jan 15, 2024 | DD/MM/YYYY, Mon DD, YYYY, etc. |
+| AMOUNT | Rs. 10,000.00, $500.00 | Currency prefixes, comma formatting |
+| IDENTIFIER | INV-001, GSTIN, PAN, IFSC | Invoice numbers, tax IDs |
+| PERCENTAGE | 18%, 5.0% | Tax rates |
+| QUANTITY | 10 Nos, Qty: 5 | Item counts |
+
+## Semantic Roles
+
+Validated candidates are assigned semantic roles:
+
+### Party Roles
+- SELLER_NAME, SELLER_ADDRESS, SELLER_GSTIN, SELLER_PAN
+- BUYER_NAME, BUYER_ADDRESS, BUYER_GSTIN, BUYER_PAN
+
+### Document Fields
+- INVOICE_NUMBER, INVOICE_DATE, DUE_DATE, PO_NUMBER
+
+### Financial Fields
+- SUBTOTAL, TAX_AMOUNT, CGST, SGST, IGST, TOTAL, GRAND_TOTAL
+
+## Debug Features
+
+### Rejection Tracing
+See why fields were rejected:
+
+```
+[validation] REJECTED: format_invalid | Item: "ABC"
+  Reason: too_short (length < 3)
+```
+
+### Decision Tracing
+See how party roles are assigned:
+
+```
+[semantics] DECISION: party_role -> SELLER
+  Factors: {"spatial": "left_upper", "anchor": "seller_keyword"}
+```
+
+### Intermediate Dumps
+With `dump_intermediates=True`, files are saved:
+- `01_ocr_*.json` - Raw OCR tokens
+- `02_layout_*.json` - Layout blocks
+- `03_sections_*.json` - Document sections
+- `04_candidates_*.json` - Raw candidates
+- `05_scored_*.json` - Scored candidates
+- `06_validated_*.json` - Validated candidates
+- `07_semantics_*.json` - Semantic entities
+- `08_final_*.json` - Final output
+
+## Dependencies
+
+```
+pytesseract>=0.3.10
+Pillow>=9.0.0
+pymupdf>=1.21.0  # or pdf2image
+```
+
+## Principles
+
+1. **Missing > Wrong**: Better to not extract than extract incorrectly
+2. **Deterministic**: Same input always produces same output
+3. **Rule-based**: No ML, no templates, no document-specific logic
+4. **Debuggable**: Full tracing of all decisions
+
+## Migration from Microservices
+
+This package replaces the following microservices:
+- ingestion-service → `run_pipeline()` entry point
+- preprocessing-service → (integrated into OCR)
+- ocr-service → `ocr.py`
+- layout-detection-service → `layout.py`
+- table-extraction-service → (integrated into layout/assembly)
+- rule-engine-service → `candidates.py`
+- candidate-scoring-service → `scoring.py`
+- validation-service → `validation.py`
+- semantic-attribution-service → `semantics.py`
+- json-formatter-service → `assembly.py`
