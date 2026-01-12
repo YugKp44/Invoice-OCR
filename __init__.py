@@ -30,6 +30,7 @@ from .sections import detect_sections
 from .candidates import extract_candidates
 from .scoring import score_candidates
 from .validation import validate_candidates
+from .selection import select_best_candidates, SelectionResult, FieldSelection
 from .semantics import assign_semantics
 from .assembly import assemble_document
 
@@ -42,6 +43,9 @@ __all__ = [
     "extract_candidates",
     "score_candidates",
     "validate_candidates",
+    "select_best_candidates",
+    "SelectionResult",
+    "FieldSelection",
     "assign_semantics",
     "assemble_document",
 ]

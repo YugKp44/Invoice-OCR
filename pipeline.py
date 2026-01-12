@@ -38,6 +38,7 @@ from .sections import detect_sections
 from .candidates import extract_candidates
 from .scoring import score_candidates
 from .validation import validate_candidates
+from .selection import select_best_candidates, SelectionResult
 from .semantics import assign_semantics
 from .assembly import assemble_document, format_output, validate_output
 from .utils.debug import (
@@ -172,6 +173,23 @@ def run_pipeline(
         dump_intermediate(
             {"candidates": [c.to_dict() for c in validated]},
             "06_validated",
+            config.output_dir,
+            tokens.job_id
+        )
+    
+    # Stage 6.5: Ranking-Based Selection (NEW)
+    # This replaces hard rejection with soft ranking
+    selection_result = select_best_candidates(
+        validated,
+        sections,
+        layout,
+        logger=logger
+    )
+    
+    if config.dump_intermediates:
+        dump_intermediate(
+            selection_result.to_dict(),
+            "06b_selection",
             config.output_dir,
             tokens.job_id
         )

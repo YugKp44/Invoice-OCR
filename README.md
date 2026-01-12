@@ -166,14 +166,20 @@ INPUT FILE (PDF/Image)
         │
         ▼
 ┌───────────────────┐
-│  5. SCORING       │  Rank candidates (advisory only)
+│  5. SCORING       │  Compute base scores (advisory only)
 │  (scoring.py)     │  Output: List[ScoredCandidate]
 └───────────────────┘
         │
         ▼
 ┌───────────────────┐
-│  6. VALIDATION    │  Apply constraint-based validation
+│  6. VALIDATION    │  Apply SOFT constraints (no hard rejection)
 │  (validation.py)  │  Output: List[ValidatedCandidate]
+└───────────────────┘
+        │
+        ▼
+┌───────────────────┐
+│  6.5 SELECTION    │  Ranking-based field selection (NEW)
+│  (selection.py)   │  Output: SelectionResult
 └───────────────────┘
         │
         ▼
@@ -280,8 +286,58 @@ With `dump_intermediates=True`, files are saved:
 - `04_candidates_*.json` - Raw candidates
 - `05_scored_*.json` - Scored candidates
 - `06_validated_*.json` - Validated candidates
+- `06b_selection_*.json` - Ranking-based selection results (NEW)
 - `07_semantics_*.json` - Semantic entities
 - `08_final_*.json` - Final output
+
+## Selection Module (NEW)
+
+The selection module (`selection.py`) implements ranking-based field selection that replaces hard rejection with soft ranking.
+
+### Design Philosophy
+
+- **Never hard-reject header lines**: Candidates from header regions are preserved
+- **Maintain Top-K candidates (K=3)**: Always keep at least 3 candidates per field
+- **Gating happens AFTER ranking**: Only catastrophic scores trigger rejection
+- **Missing > Wrong at FINAL selection only**: Allow competing hypotheses until the end
+- **Ambiguity detection**: Flag fields where multiple candidates have similar scores
+
+### Scoring Features
+
+| Feature | Description | Weight Range |
+|---------|-------------|--------------|
+| Visual prominence | Position (top=better), size, isolation | -0.02 to +0.15 |
+| Anchor proximity | Keywords like "Invoice", "Total" nearby | 0 to +0.15 |
+| Structural position | Outside tables preferred for headers | -0.08 to +0.05 |
+| Linguistic penalties | Line-item words, verbs reduce score | -0.15 to 0 |
+| Token cohesion | Clean formatting, good OCR confidence | -0.05 to +0.05 |
+| Cross-field consistency | Amount arithmetic, date sequences | 0 to +0.08 |
+
+### Output Format
+
+```json
+{
+  "selections": {
+    "INVOICE_DATE": {
+      "value": "15/01/2024",
+      "confidence": 0.87,
+      "is_ambiguous": false,
+      "alternatives": [...],
+      "reasoning_trace": [
+        "base_confidence: 0.85",
+        "visual_prominence: +0.05",
+        "anchor_proximity: +0.05"
+      ]
+    }
+  }
+}
+```
+
+### Thresholds
+
+- `AMBIGUITY_THRESHOLD = 0.15`: Score gap below this marks field as ambiguous
+- `CATASTROPHIC_THRESHOLD = 0.25`: Only reject if best score is below this
+- `TOP_K = 3`: Minimum candidates maintained per field
 
 ## Dependencies
 
@@ -298,10 +354,11 @@ pip install pytesseract Pillow pymupdf
 
 ## Principles
 
-1. **Missing > Wrong**: Better to not extract than extract incorrectly
-2. **Deterministic**: Same input always produces same output
-3. **Rule-based**: No ML, no templates, no document-specific logic
-4. **Debuggable**: Full tracing of all decisions
+1. **Missing > Wrong**: Better to not extract than extract incorrectly (at final selection only)
+2. **Rank, don't reject**: Use soft scores instead of hard rejections
+3. **Deterministic**: Same input always produces same output
+4. **Rule-based**: No ML, no templates, no document-specific logic
+5. **Debuggable**: Full tracing of all decisions with reasoning traces
 
 ## Migration from Microservices
 

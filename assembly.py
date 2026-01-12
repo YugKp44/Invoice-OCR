@@ -9,6 +9,7 @@ Responsibilities:
     - Build party blocks (seller, buyer)
     - Assemble invoice reference section
     - Compile totals section
+    - Include confidence and ambiguity flags from selection
     - Generate final output structure
 
 NO corrections, NO logic changes, NO modifications - pure aggregation.

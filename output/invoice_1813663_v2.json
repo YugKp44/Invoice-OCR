@@ -1,0 +1,6032 @@
+{
+  "job_id": "cad83e13-a37b-43d4-8ba7-d9682be043e0",
+  "source_file": "ocr_pipeline\\tests\\invoice_1813663.pdf",
+  "parties": {
+    "SELLER": {},
+    "BUYER": {},
+    "INVOICE": {
+      "invoice_number": "INVOICE",
+      "po_number": "Power"
+    },
+    "TOTALS": {
+      "tax_amount": "9.0%",
+      "total": "1.00"
+    }
+  },
+  "entities": [
+    {
+      "entity_id": "3ffdc99b-1c93-4683-a758-2a164be26485",
+      "semantic_role": "UNKNOWN",
+      "party_role": null,
+      "value": "22/11/2023",
+      "candidates": [
+        {
+          "candidate_id": "78f81eb0-59e1-41f0-ba17-f5de44c73e3f",
+          "candidate_type": "DATE",
+          "value": "22/11/2023",
+          "raw_text": "22/11/2023",
+          "bounding_box": {
+            "x": 1469,
+            "y": 865,
+            "width": 245,
+            "height": 34,
+            "page": 1
+          },
+          "confidence": 0.85,
+          "pattern_name": "DD/MM/YYYY",
+          "page": 1,
+          "context": [
+            "22/11/2023"
+          ],
+          "metadata": {
+            "priority": 10
+          },
+          "score": 0.9,
+          "score_breakdown": {
+            "base": 0.85,
+            "shape": 0.08,
+            "density": -0.02,
+            "priority": 0.03214285714285715
+          },
+          "rank": 1,
+          "is_valid": true,
+          "validation_notes": [
+            "calibration: -0.03"
+          ],
+          "adjusted_confidence": 0.87
+        }
+      ],
+      "confidence": 0.77,
+      "evidence": {},
+      "bounding_box": {
+        "x": 1469,
+        "y": 865,
+        "width": 245,
+        "height": 34,
+        "page": 1
+      },
+      "page": 1
+    },
+    {
+      "entity_id": "5a35f138-f94e-4cb3-a109-0b5e80ffc706",
+      "semantic_role": "UNKNOWN",
+      "party_role": null,
+      "value": "85423100",
+      "candidates": [
+        {
+          "candidate_id": "83cf6874-86a5-465c-9198-105c8b8659bc",
+          "candidate_type": "DATE",
+          "value": "85423100",
+          "raw_text": "85423100",
+          "bounding_box": {
+            "x": 696,
+            "y": 1337,
+            "width": 132,
+            "height": 20,
+            "page": 1
+          },
+          "confidence": 0.9,
+          "pattern_name": "DDMMYYYY",
+          "page": 1,
+          "context": [
+            "85423100"
+          ],
+          "metadata": {
+            "priority": 2
+          },
+          "score": 0.9,
+          "score_breakdown": {
+            "base": 0.9,
+            "shape": 0.0,
+            "density": 0.0,
+            "priority": 0.0035714285714285713
+          },
+          "rank": 2,
+          "is_valid": true,
+          "validation_notes": [
+            "calibration: -0.03"
+          ],
+          "adjusted_confidence": 0.87
+        }
+      ],
+      "confidence": 0.77,
+      "evidence": {},
+      "bounding_box": {
+        "x": 696,
+        "y": 1337,
+        "width": 132,
+        "height": 20,
+        "page": 1
+      },
+      "page": 1
+    },
+    {
+      "entity_id": "0818cfd7-cbf9-4871-b2f9-c203ade738dd",
+      "semantic_role": "UNKNOWN",
+      "party_role": null,
+      "value": "85446090",
+      "candidates": [
+        {
+          "candidate_id": "639c0f19-4df9-459c-ad8f-dca24ec0c944",
+          "candidate_type": "DATE",
+          "value": "85446090",
+          "raw_text": "85446090",
+          "bounding_box": {
+            "x": 696,
+            "y": 1819,
+            "width": 132,
+            "height": 20,
+            "page": 1
+          },
+          "confidence": 0.9,
+          "pattern_name": "DDMMYYYY",
+          "page": 1,
+          "context": [
+            "85446090"
+          ],
+          "metadata": {
+            "priority": 2
+          },
+          "score": 0.9,
+          "score_breakdown": {
+            "base": 0.9,
+            "shape": 0.0,
+            "density": 0.0,
+            "priority": 0.0035714285714285713
+          },
+          "rank": 4,
+          "is_valid": true,
+          "validation_notes": [
+            "calibration: -0.03"
+          ],
+          "adjusted_confidence": 0.87
+        }
+      ],
+      "confidence": 0.77,
+      "evidence": {},
+      "bounding_box": {
+        "x": 696,
+        "y": 1819,
+        "width": 132,
+        "height": 20,
+        "page": 1
+      },
+      "page": 1
+    },
+    {
+      "entity_id": "0eab72cb-845c-4798-9122-71d6c3dd0293",
+      "semantic_role": "UNKNOWN",
+      "party_role": null,
+      "value": "85439000",
+      "candidates": [
+        {
+          "candidate_id": "19f6abf3-fa90-4c6d-9632-f6a2ca2ab373",
+          "candidate_type": "DATE",
+          "value": "85439000",
+          "raw_text": "85439000",
+          "bounding_box": {
+            "x": 696,
+            "y": 2041,
+            "width": 132,
+            "height": 20,
+            "page": 1
+          },
+          "confidence": 0.9,
+          "pattern_name": "DDMMYYYY",
+          "page": 1,
+          "context": [
+            "85439000"
+          ],
+          "metadata": {
+            "priority": 2
+          },
+          "score": 0.9,
+          "score_breakdown": {
+            "base": 0.9,
+            "shape": 0.0,
+            "density": 0.0,
+            "priority": 0.0035714285714285713
+          },
+          "rank": 5,
+          "is_valid": true,
+          "validation_notes": [
+            "calibration: -0.03"
+          ],
+          "adjusted_confidence": 0.87
+        }
+      ],
+      "confidence": 0.77,
+      "evidence": {},
+      "bounding_box": {
+        "x": 696,
+        "y": 2041,
+        "width": 132,
+        "height": 20,
+        "page": 1
+      },
+      "page": 1
+    },
+    {
+      "entity_id": "4481267b-863b-496e-9387-5a63ea13dbdb",
+      "semantic_role": "UNKNOWN",
+      "party_role": null,
+      "value": "84715000",
+      "candidates": [
+        {
+          "candidate_id": "868eed80-8b27-4a17-af16-94f37edd3cad",
+          "candidate_type": "DATE",
+          "value": "84715000",
+          "raw_text": "84715000",
+          "bounding_box": {
+            "x": 696,
+            "y": 2564,
+            "width": 132,
+            "height": 20,
+            "page": 1
+          },
+          "confidence": 0.9,
+          "pattern_name": "DDMMYYYY",
+          "page": 1,
+          "context": [
+            "84715000"
+          ],
+          "metadata": {
+            "priority": 2
+          },
+          "score": 0.9,
+          "score_breakdown": {
+            "base": 0.9,
+            "shape": 0.0,
+            "density": 0.0,
+            "priority": 0.0035714285714285713
+          },
+          "rank": 7,
+          "is_valid": true,
+          "validation_notes": [
+            "calibration: -0.03"
+          ],
+          "adjusted_confidence": 0.87
+        }
+      ],
+      "confidence": 0.77,
+      "evidence": {},
+      "bounding_box": {
+        "x": 696,
+        "y": 2564,
+        "width": 132,
+        "height": 20,
+        "page": 1
+      },
+      "page": 1
+    },
+    {
+      "entity_id": "0f5179f2-1135-4eab-85db-78400898d3bf",
+      "semantic_role": "UNKNOWN",
+      "party_role": null,
+      "value": "2023",
+      "candidates": [
+        {
+          "candidate_id": "b2b747ed-7a70-46e3-b3d9-d25a54248d7c",
+          "candidate_type": "DATE",
+          "value": "2023",
+          "raw_text": "2023",
+          "bounding_box": {
+            "x": 1469,
+            "y": 865,
+            "width": 245,
+            "height": 34,
+            "page": 1
+          },
+          "confidence": 0.85,
+          "pattern_name": "Year",
+          "page": 1,
+          "context": [
+            "22/11/2023"
+          ],
+          "metadata": {
+            "priority": 1
+          },
+          "score": 0.83,
+          "score_breakdown": {
+            "base": 0.85,
+            "shape": 0.0,
+            "density": -0.02,
+            "priority": 0.0
+          },
+          "rank": 8,
+          "is_valid": true,
+          "validation_notes": [
+            "calibration: -0.03"
+          ],
+          "adjusted_confidence": 0.7999999999999999
+        }
+      ],
+      "confidence": 0.7,
+      "evidence": {},
+      "bounding_box": {
+        "x": 1469,
+        "y": 865,
+        "width": 245,
+        "height": 34,
+        "page": 1
+      },
+      "page": 1
+    },
+    {
+      "entity_id": "25c2f478-29f8-4fce-95db-0972f20b42a6",
+      "semantic_role": "TOTAL",
+      "party_role": null,
+      "value": "1.00",
+      "candidates": [
+        {
+          "candidate_id": "04569583-29b7-4215-831c-ab12348e3bc9",
+          "candidate_type": "AMOUNT",
+          "value": "1.00",
+          "raw_text": "1.00",
+          "bounding_box": {
+            "x": 1201,
+            "y": 1337,
+            "width": 55,
+            "height": 20,
+            "page": 1
+          },
+          "confidence": 0.9,
+          "pattern_name": "Comma_Decimal",
+          "page": 1,
+          "context": [
+            "1.00"
+          ],
+          "metadata": {
+            "priority": 10
+          },
+          "score": 0.9,
+          "score_breakdown": {
+            "base": 0.9,
+            "shape": 0.05,
+            "density": 0.0,
+            "priority": 0.03214285714285715
+          },
+          "rank": 1,
+          "is_valid": true,
+          "validation_notes": [
+            "arithmetic_consistent",
+            "calibration: +0.05"
+          ],
+          "adjusted_confidence": 0.95
+        }
+      ],
+      "confidence": 0.95,
+      "evidence": {
+        "spatial": "lower_right"
+      },
+      "bounding_box": {
+        "x": 1201,
+        "y": 1337,
+        "width": 55,
+        "height": 20,
+        "page": 1
+      },
+      "page": 1
+    },
+    {
+      "entity_id": "c8d0da76-d3b5-4057-81d5-3901db8a49d6",
+      "semantic_role": "TOTAL",
+      "party_role": null,
+      "value": "38.14",
+      "candidates": [
+        {
+          "candidate_id": "cf75d878-54de-43e6-ad73-3047e187d4a3",
+          "candidate_type": "AMOUNT",
+          "value": "38.14",
+          "raw_text": "38.14",
+          "bounding_box": {
+            "x": 1598,
+            "y": 1337,
+            "width": 73,
+            "height": 20,
+            "page": 1
+          },
+          "confidence": 0.9,
+          "pattern_name": "Comma_Decimal",
+          "page": 1,
+          "context": [
+            "38.14"
+          ],
+          "metadata": {
+            "priority": 10
+          },
+          "score": 0.9,
+          "score_breakdown": {
+            "base": 0.9,
+            "shape": 0.05,
+            "density": 0.0,
+            "priority": 0.03214285714285715
+          },
+          "rank": 8,
+          "is_valid": true,
+          "validation_notes": [
+            "arithmetic_consistent"
+          ],
+          "adjusted_confidence": 0.95
+        }
+      ],
+      "confidence": 0.95,
+      "evidence": {
+        "spatial": "lower_right"
+      },
+      "bounding_box": {
+        "x": 1598,
+        "y": 1337,
+        "width": 73,
+        "height": 20,
+        "page": 1
+      },
+      "page": 1
+    },
+    {
+      "entity_id": "a2c7378a-4864-47df-b28a-3866318db803",
+      "semantic_role": "TOTAL",
+      "party_role": null,
+      "value": "3.43",
+      "candidates": [
+        {
+          "candidate_id": "89a894c1-f0e7-4824-a3f3-5af2eca2614d",
+          "candidate_type": "AMOUNT",
+          "value": "3.43",
+          "raw_text": "3.43",
+          "bounding_box": {
+            "x": 1789,
+            "y": 1337,
+            "width": 55,
+            "height": 20,
+            "page": 1
+          },
+          "confidence": 0.9,
+          "pattern_name": "Comma_Decimal",
+          "page": 1,
+          "context": [
+            "3.43"
+          ],
+          "metadata": {
+            "priority": 10
+          },
+          "score": 0.9,
+          "score_breakdown": {
+            "base": 0.9,
+            "shape": 0.05,
+            "density": 0.0,
+            "priority": 0.03214285714285715
+          },
+          "rank": 10,
+          "is_valid": true,
+          "validation_notes": [
+            "arithmetic_consistent"
+          ],
+          "adjusted_confidence": 0.95
+        }
+      ],
+      "confidence": 0.95,
+      "evidence": {
+        "spatial": "lower_right"
+      },
+      "bounding_box": {
+        "x": 1789,
+        "y": 1337,
+        "width": 55,
+        "height": 20,
+        "page": 1
+      },
+      "page": 1
+    },
+    {
+      "entity_id": "fb5fd50d-484e-4e96-a600-1db7b8f9b84c",
+      "semantic_role": "TOTAL",
+      "party_role": null,
+      "value": "45.00",
+      "candidates": [
+        {
+          "candidate_id": "0015e3a9-3a5e-416c-abce-36e0f8bb8636",
+          "candidate_type": "AMOUNT",
+          "value": "45.00",
+          "raw_text": "45.00",
+          "bounding_box": {
+            "x": 2211,
+            "y": 1337,
+            "width": 74,
+            "height": 20,
+            "page": 1
+          },
+          "confidence": 0.88,
+          "pattern_name": "Comma_Decimal",
+          "page": 1,
+          "context": [
+            "45.00"
+          ],
+          "metadata": {
+            "priority": 10
+          },
+          "score": 0.9,
+          "score_breakdown": {
+            "base": 0.88,
+            "shape": 0.05,
+            "density": 0.0,
+            "priority": 0.03214285714285715
+          },
+          "rank": 14,
+          "is_valid": true,
+          "validation_notes": [],
+          "adjusted_confidence": 0.9
+        }
+      ],
+      "confidence": 0.9,
+      "evidence": {
+        "spatial": "lower_right"
+      },
+      "bounding_box": {
+        "x": 2211,
+        "y": 1337,
+        "width": 74,
+        "height": 20,
+        "page": 1
+      },
+      "page": 1
+    },
+    {
+      "entity_id": "f2ff440c-ae8e-4741-a510-fbfe6fc5912e",
+      "semantic_role": "TOTAL",
+      "party_role": null,
+      "value": "33.05",
+      "candidates": [
+        {
+          "candidate_id": "2b32bfc8-c55f-41fa-a4f8-b9f03a2a4fdc",
+          "candidate_type": "AMOUNT",
+          "value": "33.05",
+          "raw_text": "33.05",
+          "bounding_box": {
+            "x": 1598,
+            "y": 1558,
+            "width": 72,
+            "height": 20,
+            "page": 1
+          },
+          "confidence": 0.9,
+          "pattern_name": "Comma_Decimal",
+          "page": 1,
+          "context": [
+            "33.05"
+          ],
+          "metadata": {
+            "priority": 10
+          },
+          "score": 0.9,
+          "score_breakdown": {
+            "base": 0.9,
+            "shape": 0.05,
+            "density": 0.0,
+            "priority": 0.03214285714285715
+          },
+          "rank": 16,
+          "is_valid": true,
+          "validation_notes": [
+            "arithmetic_consistent"
+          ],
+          "adjusted_confidence": 0.95
+        }
+      ],
+      "confidence": 0.95,
+      "evidence": {
+        "spatial": "lower_right"
+      },
+      "bounding_box": {
+        "x": 1598,
+        "y": 1558,
+        "width": 72,
+        "height": 20,
+        "page": 1
+      },
+      "page": 1
+    },
+    {
+      "entity_id": "225381c4-d827-48cd-b1e9-646320e007cc",
+      "semantic_role": "TOTAL",
+      "party_role": null,
+      "value": "39.00",
+      "candidates": [
+        {
+          "candidate_id": "d00f554c-4813-4172-9c75-dd6523fe817a",
+          "candidate_type": "AMOUNT",
+          "value": "39.00",
+          "raw_text": "39.00",
+          "bounding_box": {
+            "x": 2212,
+            "y": 1558,
+            "width": 73,
+            "height": 20,
+            "page": 1
+          },
+          "confidence": 0.9,
+          "pattern_name": "Comma_Decimal",
+          "page": 1,
+          "context": [
+            "39.00"
+          ],
+          "metadata": {
+            "priority": 10
+          },
+          "score": 0.9,
+          "score_breakdown": {
+            "base": 0.9,
+            "shape": 0.05,
+            "density": 0.0,
+            "priority": 0.03214285714285715
+          },
+          "rank": 17,
+          "is_valid": true,
+          "validation_notes": [
+            "arithmetic_consistent"
+          ],
+          "adjusted_confidence": 0.95
+        }
+      ],
+      "confidence": 0.95,
+      "evidence": {
+        "spatial": "lower_right"
+      },
+      "bounding_box": {
+        "x": 2212,
+        "y": 1558,
+        "width": 73,
+        "height": 20,
+        "page": 1
+      },
+      "page": 1
+    },
+    {
+      "entity_id": "2a4c1951-adbb-4d88-9f3a-a6cf185b9925",
+      "semantic_role": "TOTAL",
+      "party_role": null,
+      "value": "321.19",
+      "candidates": [
+        {
+          "candidate_id": "ec9136ea-a0aa-4e38-8376-993a0ca41717",
+          "candidate_type": "AMOUNT",
+          "value": "321.19",
+          "raw_text": "321.19",
+          "bounding_box": {
+            "x": 1582,
+            "y": 2041,
+            "width": 90,
+            "height": 20,
+            "page": 1
+          },
+          "confidence": 0.9,
+          "pattern_name": "Comma_Decimal",
+          "page": 1,
+          "context": [
+            "321.19"
+          ],
+          "metadata": {
+            "priority": 10
+          },
+          "score": 0.9,
+          "score_breakdown": {
+            "base": 0.9,
+            "shape": 0.07,
+            "density": 0.0,
+            "priority": 0.03214285714285715
+          },
+          "rank": 18,
+          "is_valid": true,
+          "validation_notes": [],
+          "adjusted_confidence": 0.9
+        }
+      ],
+      "confidence": 0.9,
+      "evidence": {
+        "spatial": "lower_right"
+      },
+      "bounding_box": {
+        "x": 1582,
+        "y": 2041,
+        "width": 90,
+        "height": 20,
+        "page": 1
+      },
+      "page": 1
+    },
+    {
+      "entity_id": "1db80ecb-c53b-41a7-ae9a-981bcc900215",
+      "semantic_role": "TOTAL",
+      "party_role": null,
+      "value": "28.91",
+      "candidates": [
+        {
+          "candidate_id": "49a63203-bf29-4ad0-bc6b-e7333e2ec2c1",
+          "candidate_type": "AMOUNT",
+          "value": "28.91",
+          "raw_text": "28.91",
+          "bounding_box": {
+            "x": 1779,
+            "y": 2041,
+            "width": 73,
+            "height": 20,
+            "page": 1
+          },
+          "confidence": 0.9,
+          "pattern_name": "Comma_Decimal",
+          "page": 1,
+          "context": [
+            "28.91"
+          ],
+          "metadata": {
+            "priority": 10
+          },
+          "score": 0.9,
+          "score_breakdown": {
+            "base": 0.9,
+            "shape": 0.05,
+            "density": 0.0,
+            "priority": 0.03214285714285715
+          },
+          "rank": 19,
+          "is_valid": true,
+          "validation_notes": [
+            "arithmetic_consistent"
+          ],
+          "adjusted_confidence": 0.95
+        }
+      ],
+      "confidence": 0.95,
+      "evidence": {
+        "spatial": "lower_right"
+      },
+      "bounding_box": {
+        "x": 1779,
+        "y": 2041,
+        "width": 73,
+        "height": 20,
+        "page": 1
+      },
+      "page": 1
+    },
+    {
+      "entity_id": "7b13a7a8-0d7b-4552-b1a8-0ef9c1abc17c",
+      "semantic_role": "TOTAL",
+      "party_role": null,
+      "value": "379.00",
+      "candidates": [
+        {
+          "candidate_id": "cebaa872-6a88-4874-9754-30ac95e8fbcb",
+          "candidate_type": "AMOUNT",
+          "value": "379.00",
+          "raw_text": "379.00",
+          "bounding_box": {
+            "x": 2196,
+            "y": 2041,
+            "width": 89,
+            "height": 20,
+            "page": 1
+          },
+          "confidence": 0.9,
+          "pattern_name": "Comma_Decimal",
+          "page": 1,
+          "context": [
+            "379.00"
+          ],
+          "metadata": {
+            "priority": 10
+          },
+          "score": 0.9,
+          "score_breakdown": {
+            "base": 0.9,
+            "shape": 0.07,
+            "density": 0.0,
+            "priority": 0.03214285714285715
+          },
+          "rank": 21,
+          "is_valid": true,
+          "validation_notes": [],
+          "adjusted_confidence": 0.9
+        }
+      ],
+      "confidence": 0.9,
+      "evidence": {
+        "spatial": "lower_right"
+      },
+      "bounding_box": {
+        "x": 2196,
+        "y": 2041,
+        "width": 89,
+        "height": 20,
+        "page": 1
+      },
+      "page": 1
+    },
+    {
+      "entity_id": "04a062cb-4b68-4618-bf45-39bff6c57e07",
+      "semantic_role": "TOTAL",
+      "party_role": null,
+      "value": "20.52",
+      "candidates": [
+        {
+          "candidate_id": "59472093-6456-4313-b424-07aef87b71d6",
+          "candidate_type": "AMOUNT",
+          "value": "20.52",
+          "raw_text": "20.52",
+          "bounding_box": {
+            "x": 1779,
+            "y": 2302,
+            "width": 72,
+            "height": 20,
+            "page": 1
+          },
+          "confidence": 0.9,
+          "pattern_name": "Comma_Decimal",
+          "page": 1,
+          "context": [
+            "20.52"
+          ],
+          "metadata": {
+            "priority": 10
+          },
+          "score": 0.9,
+          "score_breakdown": {
+            "base": 0.9,
+            "shape": 0.05,
+            "density": 0.0,
+            "priority": 0.03214285714285715
+          },
+          "rank": 22,
+          "is_valid": true,
+          "validation_notes": [
+            "arithmetic_consistent"
+          ],
+          "adjusted_confidence": 0.95
+        }
+      ],
+      "confidence": 0.95,
+      "evidence": {
+        "spatial": "lower_right"
+      },
+      "bounding_box": {
+        "x": 1779,
+        "y": 2302,
+        "width": 72,
+        "height": 20,
+        "page": 1
+      },
+      "page": 1
+    },
+    {
+      "entity_id": "5d06384c-e8f2-4215-8b46-29a88a49d10c",
+      "semantic_role": "TOTAL",
+      "party_role": null,
+      "value": "269.00",
+      "candidates": [
+        {
+          "candidate_id": "d6a6d33c-c4dc-482c-839e-3fbd04b78b7f",
+          "candidate_type": "AMOUNT",
+          "value": "269.00",
+          "raw_text": "269.00",
+          "bounding_box": {
+            "x": 2196,
+            "y": 2302,
+            "width": 89,
+            "height": 20,
+            "page": 1
+          },
+          "confidence": 0.9,
+          "pattern_name": "Comma_Decimal",
+          "page": 1,
+          "context": [
+            "269.00"
+          ],
+          "metadata": {
+            "priority": 10
+          },
+          "score": 0.9,
+          "score_breakdown": {
+            "base": 0.9,
+            "shape": 0.07,
+            "density": 0.0,
+            "priority": 0.03214285714285715
+          },
+          "rank": 24,
+          "is_valid": true,
+          "validation_notes": [],
+          "adjusted_confidence": 0.9
+        }
+      ],
+      "confidence": 0.9,
+      "evidence": {
+        "spatial": "lower_right"
+      },
+      "bounding_box": {
+        "x": 2196,
+        "y": 2302,
+        "width": 89,
+        "height": 20,
+        "page": 1
+      },
+      "page": 1
+    },
+    {
+      "entity_id": "2bbf6b9d-fd74-4b3c-bdc0-a5dad1af8167",
+      "semantic_role": "TOTAL",
+      "party_role": null,
+      "value": "2,449.15",
+      "candidates": [
+        {
+          "candidate_id": "5270245d-459b-4308-8f45-67f06cf352f5",
+          "candidate_type": "AMOUNT",
+          "value": "2,449.15",
+          "raw_text": "2,449.15",
+          "bounding_box": {
+            "x": 1555,
+            "y": 2564,
+            "width": 115,
+            "height": 23,
+            "page": 1
+          },
+          "confidence": 0.9,
+          "pattern_name": "Comma_Decimal",
+          "page": 1,
+          "context": [
+            "2,449.15"
+          ],
+          "metadata": {
+            "priority": 10
+          },
+          "score": 0.9,
+          "score_breakdown": {
+            "base": 0.9,
+            "shape": 0.1,
+            "density": -0.04,
+            "priority": 0.03214285714285715
+          },
+          "rank": 25,
+          "is_valid": true,
+          "validation_notes": [
+            "arithmetic_consistent"
+          ],
+          "adjusted_confidence": 0.95
+        }
+      ],
+      "confidence": 0.95,
+      "evidence": {
+        "spatial": "lower_right"
+      },
+      "bounding_box": {
+        "x": 1555,
+        "y": 2564,
+        "width": 115,
+        "height": 23,
+        "page": 1
+      },
+      "page": 1
+    },
+    {
+      "entity_id": "35762297-ae8c-4fb9-9e68-0da36d3aa987",
+      "semantic_role": "TOTAL",
+      "party_role": null,
+      "value": "220.43",
+      "candidates": [
+        {
+          "candidate_id": "b03e4a7a-526f-4e86-859d-b1038aa71551",
+          "candidate_type": "AMOUNT",
+          "value": "220.43",
+          "raw_text": "220.43",
+          "bounding_box": {
+            "x": 1771,
+            "y": 2564,
+            "width": 90,
+            "height": 20,
+            "page": 1
+          },
+          "confidence": 0.89,
+          "pattern_name": "Comma_Decimal",
+          "page": 1,
+          "context": [
+            "220.43"
+          ],
+          "metadata": {
+            "priority": 10
+          },
+          "score": 0.9,
+          "score_breakdown": {
+            "base": 0.89,
+            "shape": 0.07,
+            "density": 0.0,
+            "priority": 0.03214285714285715
+          },
+          "rank": 26,
+          "is_valid": true,
+          "validation_notes": [
+            "arithmetic_consistent"
+          ],
+          "adjusted_confidence": 0.95
+        }
+      ],
+      "confidence": 0.95,
+      "evidence": {
+        "spatial": "lower_right"
+      },
+      "bounding_box": {
+        "x": 1771,
+        "y": 2564,
+        "width": 90,
+        "height": 20,
+        "page": 1
+      },
+      "page": 1
+    },
+    {
+      "entity_id": "726f928d-b43d-4f43-abee-8e7ed4a55b75",
+      "semantic_role": "TOTAL",
+      "party_role": null,
+      "value": "2,890.00",
+      "candidates": [
+        {
+          "candidate_id": "81c98cb9-b605-4263-b983-f91a7a1b4f21",
+          "candidate_type": "AMOUNT",
+          "value": "2,890.00",
+          "raw_text": "2,890.00",
+          "bounding_box": {
+            "x": 2169,
+            "y": 2564,
+            "width": 115,
+            "height": 23,
+            "page": 1
+          },
+          "confidence": 0.9,
+          "pattern_name": "Comma_Decimal",
+          "page": 1,
+          "context": [
+            "2,890.00"
+          ],
+          "metadata": {
+            "priority": 10
+          },
+          "score": 0.9,
+          "score_breakdown": {
+            "base": 0.9,
+            "shape": 0.1,
+            "density": -0.04,
+            "priority": 0.03214285714285715
+          },
+          "rank": 28,
+          "is_valid": true,
+          "validation_notes": [
+            "arithmetic_consistent"
+          ],
+          "adjusted_confidence": 0.95
+        }
+      ],
+      "confidence": 0.95,
+      "evidence": {
+        "spatial": "lower_right"
+      },
+      "bounding_box": {
+        "x": 2169,
+        "y": 2564,
+        "width": 115,
+        "height": 23,
+        "page": 1
+      },
+      "page": 1
+    },
+    {
+      "entity_id": "42726a0b-732d-423f-9e7f-75417dc36e95",
+      "semantic_role": "TOTAL",
+      "party_role": null,
+      "value": "449.15",
+      "candidates": [
+        {
+          "candidate_id": "ba689acf-3bf5-4418-8786-16c4a96f0d90",
+          "candidate_type": "AMOUNT",
+          "value": "449.15",
+          "raw_text": "449.15",
+          "bounding_box": {
+            "x": 1555,
+            "y": 2564,
+            "width": 115,
+            "height": 23,
+            "page": 1
+          },
+          "confidence": 0.9,
+          "pattern_name": "Simple_Decimal",
+          "page": 1,
+          "context": [
+            "2,449.15"
+          ],
+          "metadata": {
+            "priority": 5
+          },
+          "score": 0.9,
+          "score_breakdown": {
+            "base": 0.9,
+            "shape": 0.07,
+            "density": -0.04,
+            "priority": 0.014285714285714285
+          },
+          "rank": 29,
+          "is_valid": true,
+          "validation_notes": [
+            "arithmetic_consistent"
+          ],
+          "adjusted_confidence": 0.95
+        }
+      ],
+      "confidence": 0.95,
+      "evidence": {
+        "spatial": "lower_right"
+      },
+      "bounding_box": {
+        "x": 1555,
+        "y": 2564,
+        "width": 115,
+        "height": 23,
+        "page": 1
+      },
+      "page": 1
+    },
+    {
+      "entity_id": "7019c676-a21b-4734-9002-7be19b2b163c",
+      "semantic_role": "TOTAL",
+      "party_role": null,
+      "value": "890.00",
+      "candidates": [
+        {
+          "candidate_id": "f1fa22b1-0354-4e09-ba9a-900b04e9dc4f",
+          "candidate_type": "AMOUNT",
+          "value": "890.00",
+          "raw_text": "890.00",
+          "bounding_box": {
+            "x": 2169,
+            "y": 2564,
+            "width": 115,
+            "height": 23,
+            "page": 1
+          },
+          "confidence": 0.9,
+          "pattern_name": "Simple_Decimal",
+          "page": 1,
+          "context": [
+            "2,890.00"
+          ],
+          "metadata": {
+            "priority": 5
+          },
+          "score": 0.9,
+          "score_breakdown": {
+            "base": 0.9,
+            "shape": 0.07,
+            "density": -0.04,
+            "priority": 0.014285714285714285
+          },
+          "rank": 30,
+          "is_valid": true,
+          "validation_notes": [],
+          "adjusted_confidence": 0.9
+        }
+      ],
+      "confidence": 0.9,
+      "evidence": {
+        "spatial": "lower_right"
+      },
+      "bounding_box": {
+        "x": 2169,
+        "y": 2564,
+        "width": 115,
+        "height": 23,
+        "page": 1
+      },
+      "page": 1
+    },
+    {
+      "entity_id": "542b72da-df90-49b6-98ce-1b047cb88888",
+      "semantic_role": "TOTAL",
+      "party_role": null,
+      "value": "2,449",
+      "candidates": [
+        {
+          "candidate_id": "7cde5c86-a47c-4a8c-946a-ae2fb0c50dfc",
+          "candidate_type": "AMOUNT",
+          "value": "2,449",
+          "raw_text": "2,449",
+          "bounding_box": {
+            "x": 1555,
+            "y": 2564,
+            "width": 115,
+            "height": 23,
+            "page": 1
+          },
+          "confidence": 0.9,
+          "pattern_name": "Large_Number",
+          "page": 1,
+          "context": [
+            "2,449.15"
+          ],
+          "metadata": {
+            "priority": 4
+          },
+          "score": 0.9,
+          "score_breakdown": {
+            "base": 0.9,
+            "shape": 0.03,
+            "density": -0.04,
+            "priority": 0.010714285714285714
+          },
+          "rank": 31,
+          "is_valid": true,
+          "validation_notes": [
+            "arithmetic_consistent"
+          ],
+          "adjusted_confidence": 0.95
+        }
+      ],
+      "confidence": 0.95,
+      "evidence": {
+        "spatial": "lower_right"
+      },
+      "bounding_box": {
+        "x": 1555,
+        "y": 2564,
+        "width": 115,
+        "height": 23,
+        "page": 1
+      },
+      "page": 1
+    },
+    {
+      "entity_id": "89b85ebb-0b13-491d-9d95-7813802ab09e",
+      "semantic_role": "TOTAL",
+      "party_role": null,
+      "value": "2,890",
+      "candidates": [
+        {
+          "candidate_id": "8acb0167-ae7f-42db-ae9c-56c84326dbf8",
+          "candidate_type": "AMOUNT",
+          "value": "2,890",
+          "raw_text": "2,890",
+          "bounding_box": {
+            "x": 2169,
+            "y": 2564,
+            "width": 115,
+            "height": 23,
+            "page": 1
+          },
+          "confidence": 0.9,
+          "pattern_name": "Large_Number",
+          "page": 1,
+          "context": [
+            "2,890.00"
+          ],
+          "metadata": {
+            "priority": 4
+          },
+          "score": 0.9,
+          "score_breakdown": {
+            "base": 0.9,
+            "shape": 0.03,
+            "density": -0.04,
+            "priority": 0.010714285714285714
+          },
+          "rank": 32,
+          "is_valid": true,
+          "validation_notes": [
+            "arithmetic_consistent"
+          ],
+          "adjusted_confidence": 0.95
+        }
+      ],
+      "confidence": 0.95,
+      "evidence": {
+        "spatial": "lower_right"
+      },
+      "bounding_box": {
+        "x": 2169,
+        "y": 2564,
+        "width": 115,
+        "height": 23,
+        "page": 1
+      },
+      "page": 1
+    },
+    {
+      "entity_id": "d20455ed-ab7a-487b-8f11-1f98bd329b4d",
+      "semantic_role": "TOTAL",
+      "party_role": null,
+      "value": "279.68",
+      "candidates": [
+        {
+          "candidate_id": "2f43b92d-4063-473a-b0b2-c89b1742848c",
+          "candidate_type": "AMOUNT",
+          "value": "279.68",
+          "raw_text": "279.68",
+          "bounding_box": {
+            "x": 1118,
+            "y": 731,
+            "width": 90,
+            "height": 21,
+            "page": 2
+          },
+          "confidence": 0.9,
+          "pattern_name": "Comma_Decimal",
+          "page": 2,
+          "context": [
+            "279.68"
+          ],
+          "metadata": {
+            "priority": 10
+          },
+          "score": 0.9,
+          "score_breakdown": {
+            "base": 0.9,
+            "shape": 0.07,
+            "density": 0.0,
+            "priority": 0.03214285714285715
+          },
+          "rank": 33,
+          "is_valid": true,
+          "validation_notes": [
+            "page_penalty: -0.03"
+          ],
+          "adjusted_confidence": 0.87
+        }
+      ],
+      "confidence": 0.87,
+      "evidence": {
+        "spatial": "lower_right"
+      },
+      "bounding_box": {
+        "x": 1118,
+        "y": 731,
+        "width": 90,
+        "height": 21,
+        "page": 2
+      },
+      "page": 2
+    },
+    {
+      "entity_id": "08c6c046-0a92-4e95-beaa-fbd494d2f09d",
+      "semantic_role": "TOTAL",
+      "party_role": null,
+      "value": "3,107.64",
+      "candidates": [
+        {
+          "candidate_id": "e1508a8c-701e-47e7-a500-773ba93757eb",
+          "candidate_type": "AMOUNT",
+          "value": "3,107.64",
+          "raw_text": "3,107.64",
+          "bounding_box": {
+            "x": 2169,
+            "y": 619,
+            "width": 116,
+            "height": 23,
+            "page": 2
+          },
+          "confidence": 0.9,
+          "pattern_name": "Comma_Decimal",
+          "page": 2,
+          "context": [
+            "3,107.64"
+          ],
+          "metadata": {
+            "priority": 10
+          },
+          "score": 0.9,
+          "score_breakdown": {
+            "base": 0.9,
+            "shape": 0.1,
+            "density": -0.04,
+            "priority": 0.03214285714285715
+          },
+          "rank": 35,
+          "is_valid": true,
+          "validation_notes": [
+            "arithmetic_consistent",
+            "page_penalty: -0.03"
+          ],
+          "adjusted_confidence": 0.9199999999999999
+        }
+      ],
+      "confidence": 0.9199999999999999,
+      "evidence": {
+        "spatial": "lower_right"
+      },
+      "bounding_box": {
+        "x": 2169,
+        "y": 619,
+        "width": 116,
+        "height": 23,
+        "page": 2
+      },
+      "page": 2
+    },
+    {
+      "entity_id": "f21d3a5c-9f6c-4106-9be7-5966e0ba7f4d",
+      "semantic_role": "TOTAL",
+      "party_role": null,
+      "value": "559.36",
+      "candidates": [
+        {
+          "candidate_id": "afd747f6-8666-47fd-a3ad-db52d7359c3e",
+          "candidate_type": "AMOUNT",
+          "value": "559.36",
+          "raw_text": "559.36",
+          "bounding_box": {
+            "x": 2196,
+            "y": 720,
+            "width": 89,
+            "height": 20,
+            "page": 2
+          },
+          "confidence": 0.9,
+          "pattern_name": "Comma_Decimal",
+          "page": 2,
+          "context": [
+            "559.36"
+          ],
+          "metadata": {
+            "priority": 10
+          },
+          "score": 0.9,
+          "score_breakdown": {
+            "base": 0.9,
+            "shape": 0.07,
+            "density": 0.0,
+            "priority": 0.03214285714285715
+          },
+          "rank": 36,
+          "is_valid": true,
+          "validation_notes": [
+            "arithmetic_consistent",
+            "page_penalty: -0.03"
+          ],
+          "adjusted_confidence": 0.9199999999999999
+        }
+      ],
+      "confidence": 0.9199999999999999,
+      "evidence": {
+        "spatial": "lower_right"
+      },
+      "bounding_box": {
+        "x": 2196,
+        "y": 720,
+        "width": 89,
+        "height": 20,
+        "page": 2
+      },
+      "page": 2
+    },
+    {
+      "entity_id": "d60d6eae-db0e-495c-917a-8c34c1d2681d",
+      "semantic_role": "TOTAL",
+      "party_role": null,
+      "value": "3,667.00",
+      "candidates": [
+        {
+          "candidate_id": "3b1f529f-41fb-4252-a0b7-bf71b732c6ef",
+          "candidate_type": "AMOUNT",
+          "value": "3,667.00",
+          "raw_text": "3,667.00",
+          "bounding_box": {
+            "x": 2158,
+            "y": 822,
+            "width": 129,
+            "height": 25,
+            "page": 2
+          },
+          "confidence": 0.9,
+          "pattern_name": "Comma_Decimal",
+          "page": 2,
+          "context": [
+            "3,667.00"
+          ],
+          "metadata": {
+            "priority": 10
+          },
+          "score": 0.9,
+          "score_breakdown": {
+            "base": 0.9,
+            "shape": 0.1,
+            "density": -0.04,
+            "priority": 0.03214285714285715
+          },
+          "rank": 37,
+          "is_valid": true,
+          "validation_notes": [
+            "arithmetic_consistent",
+            "page_penalty: -0.03"
+          ],
+          "adjusted_confidence": 0.9199999999999999
+        }
+      ],
+      "confidence": 0.9199999999999999,
+      "evidence": {
+        "spatial": "lower_right"
+      },
+      "bounding_box": {
+        "x": 2158,
+        "y": 822,
+        "width": 129,
+        "height": 25,
+        "page": 2
+      },
+      "page": 2
+    },
+    {
+      "entity_id": "1d9fddfa-ce00-4415-a92a-c3a472c060ec",
+      "semantic_role": "TOTAL",
+      "party_role": null,
+      "value": "107.64",
+      "candidates": [
+        {
+          "candidate_id": "57c81ffa-4b50-4a39-b54f-ac113404d3aa",
+          "candidate_type": "AMOUNT",
+          "value": "107.64",
+          "raw_text": "107.64",
+          "bounding_box": {
+            "x": 2169,
+            "y": 619,
+            "width": 116,
+            "height": 23,
+            "page": 2
+          },
+          "confidence": 0.9,
+          "pattern_name": "Simple_Decimal",
+          "page": 2,
+          "context": [
+            "3,107.64"
+          ],
+          "metadata": {
+            "priority": 5
+          },
+          "score": 0.9,
+          "score_breakdown": {
+            "base": 0.9,
+            "shape": 0.07,
+            "density": -0.04,
+            "priority": 0.014285714285714285
+          },
+          "rank": 38,
+          "is_valid": true,
+          "validation_notes": [
+            "arithmetic_consistent",
+            "page_penalty: -0.03"
+          ],
+          "adjusted_confidence": 0.9199999999999999
+        }
+      ],
+      "confidence": 0.9199999999999999,
+      "evidence": {
+        "spatial": "lower_right"
+      },
+      "bounding_box": {
+        "x": 2169,
+        "y": 619,
+        "width": 116,
+        "height": 23,
+        "page": 2
+      },
+      "page": 2
+    },
+    {
+      "entity_id": "cbd176a1-c415-4721-862a-431292d0826f",
+      "semantic_role": "TOTAL",
+      "party_role": null,
+      "value": "667.00",
+      "candidates": [
+        {
+          "candidate_id": "c33fa73f-fff9-4ae4-9433-7685cf4eec66",
+          "candidate_type": "AMOUNT",
+          "value": "667.00",
+          "raw_text": "667.00",
+          "bounding_box": {
+            "x": 2158,
+            "y": 822,
+            "width": 129,
+            "height": 25,
+            "page": 2
+          },
+          "confidence": 0.9,
+          "pattern_name": "Simple_Decimal",
+          "page": 2,
+          "context": [
+            "3,667.00"
+          ],
+          "metadata": {
+            "priority": 5
+          },
+          "score": 0.9,
+          "score_breakdown": {
+            "base": 0.9,
+            "shape": 0.07,
+            "density": -0.04,
+            "priority": 0.014285714285714285
+          },
+          "rank": 39,
+          "is_valid": true,
+          "validation_notes": [
+            "arithmetic_consistent",
+            "page_penalty: -0.03"
+          ],
+          "adjusted_confidence": 0.9199999999999999
+        }
+      ],
+      "confidence": 0.9199999999999999,
+      "evidence": {
+        "spatial": "lower_right"
+      },
+      "bounding_box": {
+        "x": 2158,
+        "y": 822,
+        "width": 129,
+        "height": 25,
+        "page": 2
+      },
+      "page": 2
+    },
+    {
+      "entity_id": "cca32e9b-d94f-4fcf-9ab1-2b47b5bb0ef8",
+      "semantic_role": "TOTAL",
+      "party_role": null,
+      "value": "3,107",
+      "candidates": [
+        {
+          "candidate_id": "7a844331-ab76-4caf-8b1b-4fae17220cc2",
+          "candidate_type": "AMOUNT",
+          "value": "3,107",
+          "raw_text": "3,107",
+          "bounding_box": {
+            "x": 2169,
+            "y": 619,
+            "width": 116,
+            "height": 23,
+            "page": 2
+          },
+          "confidence": 0.9,
+          "pattern_name": "Large_Number",
+          "page": 2,
+          "context": [
+            "3,107.64"
+          ],
+          "metadata": {
+            "priority": 4
+          },
+          "score": 0.9,
+          "score_breakdown": {
+            "base": 0.9,
+            "shape": 0.03,
+            "density": -0.04,
+            "priority": 0.010714285714285714
+          },
+          "rank": 40,
+          "is_valid": true,
+          "validation_notes": [
+            "arithmetic_consistent",
+            "page_penalty: -0.03"
+          ],
+          "adjusted_confidence": 0.9199999999999999
+        }
+      ],
+      "confidence": 0.9199999999999999,
+      "evidence": {
+        "spatial": "lower_right"
+      },
+      "bounding_box": {
+        "x": 2169,
+        "y": 619,
+        "width": 116,
+        "height": 23,
+        "page": 2
+      },
+      "page": 2
+    },
+    {
+      "entity_id": "5f0fd6fa-921b-4f54-a333-7f9160bdbdce",
+      "semantic_role": "TOTAL",
+      "party_role": null,
+      "value": "3,667",
+      "candidates": [
+        {
+          "candidate_id": "0b4bc99b-2491-4d46-97fc-2e0cf0074845",
+          "candidate_type": "AMOUNT",
+          "value": "3,667",
+          "raw_text": "3,667",
+          "bounding_box": {
+            "x": 2158,
+            "y": 822,
+            "width": 129,
+            "height": 25,
+            "page": 2
+          },
+          "confidence": 0.9,
+          "pattern_name": "Large_Number",
+          "page": 2,
+          "context": [
+            "3,667.00"
+          ],
+          "metadata": {
+            "priority": 4
+          },
+          "score": 0.9,
+          "score_breakdown": {
+            "base": 0.9,
+            "shape": 0.03,
+            "density": -0.04,
+            "priority": 0.010714285714285714
+          },
+          "rank": 41,
+          "is_valid": true,
+          "validation_notes": [
+            "arithmetic_consistent",
+            "page_penalty: -0.03"
+          ],
+          "adjusted_confidence": 0.9199999999999999
+        }
+      ],
+      "confidence": 0.9199999999999999,
+      "evidence": {
+        "spatial": "lower_right"
+      },
+      "bounding_box": {
+        "x": 2158,
+        "y": 822,
+        "width": 129,
+        "height": 25,
+        "page": 2
+      },
+      "page": 2
+    },
+    {
+      "entity_id": "e3412a71-9bab-43ff-b9c9-8826506eae3b",
+      "semantic_role": "TOTAL",
+      "party_role": null,
+      "value": "0.00",
+      "candidates": [
+        {
+          "candidate_id": "67d5d2eb-a3cf-4bec-86da-a04c8b918e32",
+          "candidate_type": "AMOUNT",
+          "value": "0.00",
+          "raw_text": "0.00",
+          "bounding_box": {
+            "x": 1371,
+            "y": 1558,
+            "width": 56,
+            "height": 20,
+            "page": 1
+          },
+          "confidence": 0.81,
+          "pattern_name": "Comma_Decimal",
+          "page": 1,
+          "context": [
+            "0.00"
+          ],
+          "metadata": {
+            "priority": 10
+          },
+          "score": 0.8921428571428572,
+          "score_breakdown": {
+            "base": 0.81,
+            "shape": 0.05,
+            "density": 0.0,
+            "priority": 0.03214285714285715
+          },
+          "rank": 42,
+          "is_valid": true,
+          "validation_notes": [],
+          "adjusted_confidence": 0.8921428571428572
+        }
+      ],
+      "confidence": 0.8921428571428572,
+      "evidence": {
+        "spatial": "lower_right"
+      },
+      "bounding_box": {
+        "x": 1371,
+        "y": 1558,
+        "width": 56,
+        "height": 20,
+        "page": 1
+      },
+      "page": 1
+    },
+    {
+      "entity_id": "247f93b9-4aa9-4640-a012-4d90c704c478",
+      "semantic_role": "TOTAL",
+      "party_role": null,
+      "value": "227.97",
+      "candidates": [
+        {
+          "candidate_id": "e7639048-19c0-4dad-bd1d-765831b79462",
+          "candidate_type": "AMOUNT",
+          "value": "227.97",
+          "raw_text": "227.97",
+          "bounding_box": {
+            "x": 1582,
+            "y": 2302,
+            "width": 89,
+            "height": 20,
+            "page": 1
+          },
+          "confidence": 0.66,
+          "pattern_name": "Comma_Decimal",
+          "page": 1,
+          "context": [
+            "227.97"
+          ],
+          "metadata": {
+            "priority": 10
+          },
+          "score": 0.7621428571428572,
+          "score_breakdown": {
+            "base": 0.66,
+            "shape": 0.07,
+            "density": 0.0,
+            "priority": 0.03214285714285715
+          },
+          "rank": 50,
+          "is_valid": true,
+          "validation_notes": [],
+          "adjusted_confidence": 0.7621428571428572
+        }
+      ],
+      "confidence": 0.7621428571428572,
+      "evidence": {
+        "spatial": "lower_right"
+      },
+      "bounding_box": {
+        "x": 1582,
+        "y": 2302,
+        "width": 89,
+        "height": 20,
+        "page": 1
+      },
+      "page": 1
+    },
+    {
+      "entity_id": "ac2a2fbe-268f-4179-9e92-7624ea0183d6",
+      "semantic_role": "TOTAL",
+      "party_role": null,
+      "value": "2.98",
+      "candidates": [
+        {
+          "candidate_id": "67a0c271-85c9-468d-843c-5b78a3b94877",
+          "candidate_type": "AMOUNT",
+          "value": "2.98",
+          "raw_text": "2.98",
+          "bounding_box": {
+            "x": 1789,
+            "y": 1558,
+            "width": 56,
+            "height": 20,
+            "page": 1
+          },
+          "confidence": 0.52,
+          "pattern_name": "Comma_Decimal",
+          "page": 1,
+          "context": [
+            "2.98"
+          ],
+          "metadata": {
+            "priority": 10
+          },
+          "score": 0.6021428571428572,
+          "score_breakdown": {
+            "base": 0.52,
+            "shape": 0.05,
+            "density": 0.0,
+            "priority": 0.03214285714285715
+          },
+          "rank": 54,
+          "is_valid": true,
+          "validation_notes": [],
+          "adjusted_confidence": 0.6021428571428572
+        }
+      ],
+      "confidence": 0.6021428571428572,
+      "evidence": {
+        "spatial": "lower_right"
+      },
+      "bounding_box": {
+        "x": 1789,
+        "y": 1558,
+        "width": 56,
+        "height": 20,
+        "page": 1
+      },
+      "page": 1
+    },
+    {
+      "entity_id": "c1e6b4f1-7d90-45e7-8b3e-33c1f9ed758a",
+      "semantic_role": "UNKNOWN",
+      "party_role": "UNKNOWN",
+      "value": "27AALCM3536H1ZA",
+      "candidates": [
+        {
+          "candidate_id": "e937fbb6-5461-4a1d-a830-4d22bfcc9b15",
+          "candidate_type": "IDENTIFIER",
+          "value": "27AALCM3536H1ZA",
+          "raw_text": "27AALCM3536H1ZA",
+          "bounding_box": {
+            "x": 1686,
+            "y": 442,
+            "width": 239,
+            "height": 18,
+            "page": 1
+          },
+          "confidence": 0.9,
+          "pattern_name": "GSTIN",
+          "page": 1,
+          "context": [
+            "27AALCM3536H1ZA"
+          ],
+          "metadata": {
+            "priority": 15
+          },
+          "score": 0.9,
+          "score_breakdown": {
+            "base": 0.9,
+            "shape": 0.13,
+            "density": 0.0,
+            "priority": 0.05
+          },
+          "rank": 1,
+          "is_valid": true,
+          "validation_notes": [
+            "outlier_penalty: -0.10"
+          ],
+          "adjusted_confidence": 0.8
+        }
+      ],
+      "confidence": 0.8,
+      "evidence": {
+        "format": "GSTIN"
+      },
+      "bounding_box": {
+        "x": 1686,
+        "y": 442,
+        "width": 239,
+        "height": 18,
+        "page": 1
+      },
+      "page": 1
+    },
+    {
+      "entity_id": "d824a592-b037-49b5-a185-5bb0336fe937",
+      "semantic_role": "UNKNOWN",
+      "party_role": "UNKNOWN",
+      "value": "27AADCF9890P1ZN",
+      "candidates": [
+        {
+          "candidate_id": "eeb9c9e2-d2bb-4412-906e-9d56d6c2c7ee",
+          "candidate_type": "IDENTIFIER",
+          "value": "27AADCF9890P1ZN",
+          "raw_text": "27AADCF9890P1ZN",
+          "bounding_box": {
+            "x": 304,
+            "y": 1072,
+            "width": 259,
+            "height": 20,
+            "page": 1
+          },
+          "confidence": 0.9,
+          "pattern_name": "GSTIN",
+          "page": 1,
+          "context": [
+            "27AADCF9890P1ZN"
+          ],
+          "metadata": {
+            "priority": 15
+          },
+          "score": 0.9,
+          "score_breakdown": {
+            "base": 0.9,
+            "shape": 0.13,
+            "density": 0.0,
+            "priority": 0.05
+          },
+          "rank": 4,
+          "is_valid": true,
+          "validation_notes": [
+            "outlier_penalty: -0.10"
+          ],
+          "adjusted_confidence": 0.8
+        }
+      ],
+      "confidence": 0.8,
+      "evidence": {
+        "format": "GSTIN"
+      },
+      "bounding_box": {
+        "x": 304,
+        "y": 1072,
+        "width": 259,
+        "height": 20,
+        "page": 1
+      },
+      "page": 1
+    },
+    {
+      "entity_id": "8f26ee33-c16d-4435-afed-fe58116eb35f",
+      "semantic_role": "INVOICE_NUMBER",
+      "party_role": null,
+      "value": "INVOICE",
+      "candidates": [
+        {
+          "candidate_id": "7cf51c32-8e91-462b-9674-769a5a852c95",
+          "candidate_type": "IDENTIFIER",
+          "value": "INVOICE",
+          "raw_text": "INVOICE",
+          "bounding_box": {
+            "x": 1062,
+            "y": 69,
+            "width": 106,
+            "height": 20,
+            "page": 1
+          },
+          "confidence": 0.9,
+          "pattern_name": "Invoice_INV",
+          "page": 1,
+          "context": [
+            "INVOICE"
+          ],
+          "metadata": {
+            "priority": 10
+          },
+          "score": 0.9,
+          "score_breakdown": {
+            "base": 0.9,
+            "shape": 0.0,
+            "density": 0.0,
+            "priority": 0.03214285714285715
+          },
+          "rank": 5,
+          "is_valid": true,
+          "validation_notes": [],
+          "adjusted_confidence": 0.9
+        }
+      ],
+      "confidence": 0.9,
+      "evidence": {
+        "anchor": "invoice"
+      },
+      "bounding_box": {
+        "x": 1062,
+        "y": 69,
+        "width": 106,
+        "height": 20,
+        "page": 1
+      },
+      "page": 1
+    },
+    {
+      "entity_id": "628573c7-c819-4e35-a4f1-3b31cb90262d",
+      "semantic_role": "INVOICE_NUMBER",
+      "party_role": null,
+      "value": "Invoice",
+      "candidates": [
+        {
+          "candidate_id": "1a0234ed-7171-4b75-a407-c4eedee0b3a0",
+          "candidate_type": "IDENTIFIER",
+          "value": "Invoice",
+          "raw_text": "Invoice",
+          "bounding_box": {
+            "x": 1461,
+            "y": 642,
+            "width": 272,
+            "height": 48,
+            "page": 1
+          },
+          "confidence": 0.88,
+          "pattern_name": "Invoice_INV",
+          "page": 1,
+          "context": [
+            "Invoice#"
+          ],
+          "metadata": {
+            "priority": 10
+          },
+          "score": 0.9,
+          "score_breakdown": {
+            "base": 0.88,
+            "shape": 0.0,
+            "density": 0.0,
+            "priority": 0.03214285714285715
+          },
+          "rank": 6,
+          "is_valid": true,
+          "validation_notes": [],
+          "adjusted_confidence": 0.9
+        }
+      ],
+      "confidence": 0.9,
+      "evidence": {
+        "anchor": "invoice"
+      },
+      "bounding_box": {
+        "x": 1461,
+        "y": 642,
+        "width": 272,
+        "height": 48,
+        "page": 1
+      },
+      "page": 1
+    },
+    {
+      "entity_id": "7a9372ae-5ac9-4504-92a8-6a7f1893908d",
+      "semantic_role": "UNKNOWN",
+      "party_role": null,
+      "value": "INV2324",
+      "candidates": [
+        {
+          "candidate_id": "1906a6ac-9f46-45ac-b042-2474efaf3eaf",
+          "candidate_type": "IDENTIFIER",
+          "value": "INV2324",
+          "raw_text": "INV2324",
+          "bounding_box": {
+            "x": 1468,
+            "y": 1020,
+            "width": 265,
+            "height": 27,
+            "page": 1
+          },
+          "confidence": 0.9,
+          "pattern_name": "Invoice_INV",
+          "page": 1,
+          "context": [
+            "INV2324/192116"
+          ],
+          "metadata": {
+            "priority": 10
+          },
+          "score": 0.9,
+          "score_breakdown": {
+            "base": 0.9,
+            "shape": 0.05,
+            "density": -0.02,
+            "priority": 0.03214285714285715
+          },
+          "rank": 9,
+          "is_valid": true,
+          "validation_notes": [],
+          "adjusted_confidence": 0.9
+        }
+      ],
+      "confidence": 0.8,
+      "evidence": {},
+      "bounding_box": {
+        "x": 1468,
+        "y": 1020,
+        "width": 265,
+        "height": 27,
+        "page": 1
+      },
+      "page": 1
+    },
+    {
+      "entity_id": "5fcc2d1b-78b5-4530-a0ee-bca2e189a435",
+      "semantic_role": "PO_NUMBER",
+      "party_role": null,
+      "value": "Power",
+      "candidates": [
+        {
+          "candidate_id": "1597b58c-a89a-4d28-8bbf-54d180a64939",
+          "candidate_type": "IDENTIFIER",
+          "value": "Power",
+          "raw_text": "Power",
+          "bounding_box": {
+            "x": 286,
+            "y": 1896,
+            "width": 67,
+            "height": 34,
+            "page": 1
+          },
+          "confidence": 0.9,
+          "pattern_name": "Invoice_PO",
+          "page": 1,
+          "context": [
+            "Power"
+          ],
+          "metadata": {
+            "priority": 10
+          },
+          "score": 0.9,
+          "score_breakdown": {
+            "base": 0.9,
+            "shape": 0.0,
+            "density": 0.0,
+            "priority": 0.03214285714285715
+          },
+          "rank": 10,
+          "is_valid": true,
+          "validation_notes": [],
+          "adjusted_confidence": 0.9
+        }
+      ],
+      "confidence": 0.9,
+      "evidence": {
+        "anchor": "po"
+      },
+      "bounding_box": {
+        "x": 286,
+        "y": 1896,
+        "width": 67,
+        "height": 34,
+        "page": 1
+      },
+      "page": 1
+    },
+    {
+      "entity_id": "1616cdad-44c1-4d92-9eab-ee45f11eac42",
+      "semantic_role": "UNKNOWN",
+      "party_role": null,
+      "value": "411015",
+      "candidates": [
+        {
+          "candidate_id": "ac42b3f1-2498-4426-b35c-92a3d1d59b15",
+          "candidate_type": "IDENTIFIER",
+          "value": "411015",
+          "raw_text": "411015",
+          "bounding_box": {
+            "x": 2218,
+            "y": 234,
+            "width": 89,
+            "height": 18,
+            "page": 1
+          },
+          "confidence": 0.9,
+          "pattern_name": "Numeric_ID",
+          "page": 1,
+          "context": [
+            "411015"
+          ],
+          "metadata": {
+            "priority": 3
+          },
+          "score": 0.9,
+          "score_breakdown": {
+            "base": 0.9,
+            "shape": 0.0,
+            "density": 0.0,
+            "priority": 0.007142857142857143
+          },
+          "rank": 11,
+          "is_valid": true,
+          "validation_notes": [],
+          "adjusted_confidence": 0.9
+        }
+      ],
+      "confidence": 0.8,
+      "evidence": {},
+      "bounding_box": {
+        "x": 2218,
+        "y": 234,
+        "width": 89,
+        "height": 18,
+        "page": 1
+      },
+      "page": 1
+    },
+    {
+      "entity_id": "41c0a48b-3933-432b-8945-17da0bf139c1",
+      "semantic_role": "UNKNOWN",
+      "party_role": "UNKNOWN",
+      "value": "02068197600",
+      "candidates": [
+        {
+          "candidate_id": "0e63b5a0-338b-47e1-94ad-e72953354be1",
+          "candidate_type": "IDENTIFIER",
+          "value": "02068197600",
+          "raw_text": "02068197600",
+          "bounding_box": {
+            "x": 1633,
+            "y": 338,
+            "width": 164,
+            "height": 18,
+            "page": 1
+          },
+          "confidence": 0.9,
+          "pattern_name": "Phone_Country",
+          "page": 1,
+          "context": [
+            "02068197600"
+          ],
+          "metadata": {
+            "priority": 9
+          },
+          "score": 0.9,
+          "score_breakdown": {
+            "base": 0.9,
+            "shape": 0.03,
+            "density": 0.0,
+            "priority": 0.02857142857142857
+          },
+          "rank": 12,
+          "is_valid": true,
+          "validation_notes": [],
+          "adjusted_confidence": 0.9
+        }
+      ],
+      "confidence": 0.9,
+      "evidence": {
+        "format": "phone"
+      },
+      "bounding_box": {
+        "x": 1633,
+        "y": 338,
+        "width": 164,
+        "height": 18,
+        "page": 1
+      },
+      "page": 1
+    },
+    {
+      "entity_id": "b3eb10d8-fab3-4a38-9485-c0449fb25f7c",
+      "semantic_role": "UNKNOWN",
+      "party_role": null,
+      "value": "422003",
+      "candidates": [
+        {
+          "candidate_id": "44668b6d-de3a-4f88-ad49-2e1b47e7a2c5",
+          "candidate_type": "IDENTIFIER",
+          "value": "422003",
+          "raw_text": "422003",
+          "bounding_box": {
+            "x": 848,
+            "y": 808,
+            "width": 98,
+            "height": 20,
+            "page": 1
+          },
+          "confidence": 0.9,
+          "pattern_name": "Numeric_ID",
+          "page": 1,
+          "context": [
+            "422003"
+          ],
+          "metadata": {
+            "priority": 3
+          },
+          "score": 0.9,
+          "score_breakdown": {
+            "base": 0.9,
+            "shape": 0.0,
+            "density": 0.0,
+            "priority": 0.007142857142857143
+          },
+          "rank": 15,
+          "is_valid": true,
+          "validation_notes": [],
+          "adjusted_confidence": 0.9
+        }
+      ],
+      "confidence": 0.8,
+      "evidence": {},
+      "bounding_box": {
+        "x": 848,
+        "y": 808,
+        "width": 98,
+        "height": 20,
+        "page": 1
+      },
+      "page": 1
+    },
+    {
+      "entity_id": "86357126-c200-41d8-8b59-6f2dff0cccce",
+      "semantic_role": "UNKNOWN",
+      "party_role": "UNKNOWN",
+      "value": "8308350828",
+      "candidates": [
+        {
+          "candidate_id": "7b35b24c-8dd3-4c87-a1b5-d483990d0275",
+          "candidate_type": "IDENTIFIER",
+          "value": "8308350828",
+          "raw_text": "8308350828",
+          "bounding_box": {
+            "x": 781,
+            "y": 928,
+            "width": 167,
+            "height": 20,
+            "page": 1
+          },
+          "confidence": 0.9,
+          "pattern_name": "Phone_10",
+          "page": 1,
+          "context": [
+            "8308350828"
+          ],
+          "metadata": {
+            "priority": 8
+          },
+          "score": 0.9,
+          "score_breakdown": {
+            "base": 0.9,
+            "shape": 0.03,
+            "density": 0.0,
+            "priority": 0.025
+          },
+          "rank": 17,
+          "is_valid": true,
+          "validation_notes": [],
+          "adjusted_confidence": 0.9
+        }
+      ],
+      "confidence": 0.9,
+      "evidence": {
+        "format": "phone"
+      },
+      "bounding_box": {
+        "x": 781,
+        "y": 928,
+        "width": 167,
+        "height": 20,
+        "page": 1
+      },
+      "page": 1
+    },
+    {
+      "entity_id": "2cb602ed-db7f-4489-931d-011871ff8fc9",
+      "semantic_role": "UNKNOWN",
+      "party_role": null,
+      "value": "1142496",
+      "candidates": [
+        {
+          "candidate_id": "1ac97c87-a494-4e01-9285-ef688055b396",
+          "candidate_type": "IDENTIFIER",
+          "value": "1142496",
+          "raw_text": "1142496",
+          "bounding_box": {
+            "x": 286,
+            "y": 1337,
+            "width": 135,
+            "height": 24,
+            "page": 1
+          },
+          "confidence": 0.9,
+          "pattern_name": "Numeric_ID",
+          "page": 1,
+          "context": [
+            "[1142496]"
+          ],
+          "metadata": {
+            "priority": 3
+          },
+          "score": 0.9,
+          "score_breakdown": {
+            "base": 0.9,
+            "shape": 0.0,
+            "density": 0.0,
+            "priority": 0.007142857142857143
+          },
+          "rank": 19,
+          "is_valid": true,
+          "validation_notes": [],
+          "adjusted_confidence": 0.9
+        }
+      ],
+      "confidence": 0.8,
+      "evidence": {},
+      "bounding_box": {
+        "x": 286,
+        "y": 1337,
+        "width": 135,
+        "height": 24,
+        "page": 1
+      },
+      "page": 1
+    },
+    {
+      "entity_id": "e682f0db-5726-45f0-860c-81485c5667d4",
+      "semantic_role": "UNKNOWN",
+      "party_role": null,
+      "value": "85423100",
+      "candidates": [
+        {
+          "candidate_id": "6554b554-a708-4114-834a-8aa4cf422dfb",
+          "candidate_type": "IDENTIFIER",
+          "value": "85423100",
+          "raw_text": "85423100",
+          "bounding_box": {
+            "x": 696,
+            "y": 1337,
+            "width": 132,
+            "height": 20,
+            "page": 1
+          },
+          "confidence": 0.9,
+          "pattern_name": "Numeric_ID",
+          "page": 1,
+          "context": [
+            "85423100"
+          ],
+          "metadata": {
+            "priority": 3
+          },
+          "score": 0.9,
+          "score_breakdown": {
+            "base": 0.9,
+            "shape": 0.0,
+            "density": 0.0,
+            "priority": 0.007142857142857143
+          },
+          "rank": 20,
+          "is_valid": true,
+          "validation_notes": [],
+          "adjusted_confidence": 0.9
+        }
+      ],
+      "confidence": 0.8,
+      "evidence": {},
+      "bounding_box": {
+        "x": 696,
+        "y": 1337,
+        "width": 132,
+        "height": 20,
+        "page": 1
+      },
+      "page": 1
+    },
+    {
+      "entity_id": "9fc475d4-d615-4721-975a-9022322fe536",
+      "semantic_role": "UNKNOWN",
+      "party_role": null,
+      "value": "140000",
+      "candidates": [
+        {
+          "candidate_id": "357826ae-5bc7-4799-964c-8d5342340fb3",
+          "candidate_type": "IDENTIFIER",
+          "value": "140000",
+          "raw_text": "140000",
+          "bounding_box": {
+            "x": 950,
+            "y": 1337,
+            "width": 140,
+            "height": 20,
+            "page": 1
+          },
+          "confidence": 0.9,
+          "pattern_name": "Numeric_ID",
+          "page": 1,
+          "context": [
+            "38.140000"
+          ],
+          "metadata": {
+            "priority": 3
+          },
+          "score": 0.9,
+          "score_breakdown": {
+            "base": 0.9,
+            "shape": 0.0,
+            "density": 0.0,
+            "priority": 0.007142857142857143
+          },
+          "rank": 22,
+          "is_valid": true,
+          "validation_notes": [],
+          "adjusted_confidence": 0.9
+        }
+      ],
+      "confidence": 0.8,
+      "evidence": {},
+      "bounding_box": {
+        "x": 950,
+        "y": 1337,
+        "width": 140,
+        "height": 20,
+        "page": 1
+      },
+      "page": 1
+    },
+    {
+      "entity_id": "36066ef5-faa7-4b4d-9926-8e810496f506",
+      "semantic_role": "UNKNOWN",
+      "party_role": null,
+      "value": "1142434",
+      "candidates": [
+        {
+          "candidate_id": "778cdf52-01e8-42cd-a094-fbe4d5e3ddb5",
+          "candidate_type": "IDENTIFIER",
+          "value": "1142434",
+          "raw_text": "1142434",
+          "bounding_box": {
+            "x": 286,
+            "y": 1558,
+            "width": 135,
+            "height": 24,
+            "page": 1
+          },
+          "confidence": 0.9,
+          "pattern_name": "Numeric_ID",
+          "page": 1,
+          "context": [
+            "[1142434]"
+          ],
+          "metadata": {
+            "priority": 3
+          },
+          "score": 0.9,
+          "score_breakdown": {
+            "base": 0.9,
+            "shape": 0.0,
+            "density": 0.0,
+            "priority": 0.007142857142857143
+          },
+          "rank": 24,
+          "is_valid": true,
+          "validation_notes": [],
+          "adjusted_confidence": 0.9
+        }
+      ],
+      "confidence": 0.8,
+      "evidence": {},
+      "bounding_box": {
+        "x": 286,
+        "y": 1558,
+        "width": 135,
+        "height": 24,
+        "page": 1
+      },
+      "page": 1
+    },
+    {
+      "entity_id": "59a13f5c-dff8-4633-b2d6-e51c9ae8654c",
+      "semantic_role": "UNKNOWN",
+      "party_role": null,
+      "value": "050000",
+      "candidates": [
+        {
+          "candidate_id": "a38cdf65-6867-44bc-bcf3-70bfb856d1b9",
+          "candidate_type": "IDENTIFIER",
+          "value": "050000",
+          "raw_text": "050000",
+          "bounding_box": {
+            "x": 950,
+            "y": 1558,
+            "width": 140,
+            "height": 20,
+            "page": 1
+          },
+          "confidence": 0.9,
+          "pattern_name": "Numeric_ID",
+          "page": 1,
+          "context": [
+            "33.050000"
+          ],
+          "metadata": {
+            "priority": 3
+          },
+          "score": 0.9,
+          "score_breakdown": {
+            "base": 0.9,
+            "shape": 0.0,
+            "density": 0.0,
+            "priority": 0.007142857142857143
+          },
+          "rank": 25,
+          "is_valid": true,
+          "validation_notes": [],
+          "adjusted_confidence": 0.9
+        }
+      ],
+      "confidence": 0.8,
+      "evidence": {},
+      "bounding_box": {
+        "x": 950,
+        "y": 1558,
+        "width": 140,
+        "height": 20,
+        "page": 1
+      },
+      "page": 1
+    },
+    {
+      "entity_id": "fed8d417-399d-4b65-bd8f-03c8ca0f380f",
+      "semantic_role": "UNKNOWN",
+      "party_role": null,
+      "value": "121507",
+      "candidates": [
+        {
+          "candidate_id": "17b3b2d4-e752-4b81-8b75-83a108abd17f",
+          "candidate_type": "IDENTIFIER",
+          "value": "121507",
+          "raw_text": "121507",
+          "bounding_box": {
+            "x": 286,
+            "y": 1819,
+            "width": 118,
+            "height": 24,
+            "page": 1
+          },
+          "confidence": 0.9,
+          "pattern_name": "Numeric_ID",
+          "page": 1,
+          "context": [
+            "[121507]"
+          ],
+          "metadata": {
+            "priority": 3
+          },
+          "score": 0.9,
+          "score_breakdown": {
+            "base": 0.9,
+            "shape": 0.0,
+            "density": 0.0,
+            "priority": 0.007142857142857143
+          },
+          "rank": 26,
+          "is_valid": true,
+          "validation_notes": [],
+          "adjusted_confidence": 0.9
+        }
+      ],
+      "confidence": 0.8,
+      "evidence": {},
+      "bounding_box": {
+        "x": 286,
+        "y": 1819,
+        "width": 118,
+        "height": 24,
+        "page": 1
+      },
+      "page": 1
+    },
+    {
+      "entity_id": "53be0357-14ab-42c7-b941-039aa18feb92",
+      "semantic_role": "UNKNOWN",
+      "party_role": null,
+      "value": "85446090",
+      "candidates": [
+        {
+          "candidate_id": "15b9083d-bada-4618-a550-62747fa00212",
+          "candidate_type": "IDENTIFIER",
+          "value": "85446090",
+          "raw_text": "85446090",
+          "bounding_box": {
+            "x": 696,
+            "y": 1819,
+            "width": 132,
+            "height": 20,
+            "page": 1
+          },
+          "confidence": 0.9,
+          "pattern_name": "Numeric_ID",
+          "page": 1,
+          "context": [
+            "85446090"
+          ],
+          "metadata": {
+            "priority": 3
+          },
+          "score": 0.9,
+          "score_breakdown": {
+            "base": 0.9,
+            "shape": 0.0,
+            "density": 0.0,
+            "priority": 0.007142857142857143
+          },
+          "rank": 27,
+          "is_valid": true,
+          "validation_notes": [],
+          "adjusted_confidence": 0.9
+        }
+      ],
+      "confidence": 0.8,
+      "evidence": {},
+      "bounding_box": {
+        "x": 696,
+        "y": 1819,
+        "width": 132,
+        "height": 20,
+        "page": 1
+      },
+      "page": 1
+    },
+    {
+      "entity_id": "3e7b4877-ab77-4a0c-a9df-1f3c6584dd11",
+      "semantic_role": "UNKNOWN",
+      "party_role": null,
+      "value": "1675067",
+      "candidates": [
+        {
+          "candidate_id": "034f1426-404e-4f5b-8a27-2ccb666117ed",
+          "candidate_type": "IDENTIFIER",
+          "value": "1675067",
+          "raw_text": "1675067",
+          "bounding_box": {
+            "x": 286,
+            "y": 2041,
+            "width": 135,
+            "height": 24,
+            "page": 1
+          },
+          "confidence": 0.9,
+          "pattern_name": "Numeric_ID",
+          "page": 1,
+          "context": [
+            "[1675067]"
+          ],
+          "metadata": {
+            "priority": 3
+          },
+          "score": 0.9,
+          "score_breakdown": {
+            "base": 0.9,
+            "shape": 0.0,
+            "density": 0.0,
+            "priority": 0.007142857142857143
+          },
+          "rank": 28,
+          "is_valid": true,
+          "validation_notes": [],
+          "adjusted_confidence": 0.9
+        }
+      ],
+      "confidence": 0.8,
+      "evidence": {},
+      "bounding_box": {
+        "x": 286,
+        "y": 2041,
+        "width": 135,
+        "height": 24,
+        "page": 1
+      },
+      "page": 1
+    },
+    {
+      "entity_id": "246875e5-9235-449d-a884-cce90bd27d87",
+      "semantic_role": "UNKNOWN",
+      "party_role": null,
+      "value": "85439000",
+      "candidates": [
+        {
+          "candidate_id": "fbaa4f92-f9e3-42ed-aa5d-34e27ce05a9f",
+          "candidate_type": "IDENTIFIER",
+          "value": "85439000",
+          "raw_text": "85439000",
+          "bounding_box": {
+            "x": 696,
+            "y": 2041,
+            "width": 132,
+            "height": 20,
+            "page": 1
+          },
+          "confidence": 0.9,
+          "pattern_name": "Numeric_ID",
+          "page": 1,
+          "context": [
+            "85439000"
+          ],
+          "metadata": {
+            "priority": 3
+          },
+          "score": 0.9,
+          "score_breakdown": {
+            "base": 0.9,
+            "shape": 0.0,
+            "density": 0.0,
+            "priority": 0.007142857142857143
+          },
+          "rank": 29,
+          "is_valid": true,
+          "validation_notes": [],
+          "adjusted_confidence": 0.9
+        }
+      ],
+      "confidence": 0.8,
+      "evidence": {},
+      "bounding_box": {
+        "x": 696,
+        "y": 2041,
+        "width": 132,
+        "height": 20,
+        "page": 1
+      },
+      "page": 1
+    },
+    {
+      "entity_id": "928117c1-3f82-4abb-91ff-76a3dbf60fb8",
+      "semantic_role": "UNKNOWN",
+      "party_role": null,
+      "value": "190000",
+      "candidates": [
+        {
+          "candidate_id": "85ac7e8d-95b5-4895-9c11-5b7e14e6bf6b",
+          "candidate_type": "IDENTIFIER",
+          "value": "190000",
+          "raw_text": "190000",
+          "bounding_box": {
+            "x": 934,
+            "y": 2041,
+            "width": 157,
+            "height": 20,
+            "page": 1
+          },
+          "confidence": 0.9,
+          "pattern_name": "Numeric_ID",
+          "page": 1,
+          "context": [
+            "321.190000"
+          ],
+          "metadata": {
+            "priority": 3
+          },
+          "score": 0.9,
+          "score_breakdown": {
+            "base": 0.9,
+            "shape": 0.0,
+            "density": 0.0,
+            "priority": 0.007142857142857143
+          },
+          "rank": 31,
+          "is_valid": true,
+          "validation_notes": [],
+          "adjusted_confidence": 0.9
+        }
+      ],
+      "confidence": 0.8,
+      "evidence": {},
+      "bounding_box": {
+        "x": 934,
+        "y": 2041,
+        "width": 157,
+        "height": 20,
+        "page": 1
+      },
+      "page": 1
+    },
+    {
+      "entity_id": "63bf352c-fc4f-4a0b-9223-381e68462a20",
+      "semantic_role": "UNKNOWN",
+      "party_role": null,
+      "value": "1675072",
+      "candidates": [
+        {
+          "candidate_id": "57af628d-a69c-4f2d-8222-160b3da42027",
+          "candidate_type": "IDENTIFIER",
+          "value": "1675072",
+          "raw_text": "1675072",
+          "bounding_box": {
+            "x": 286,
+            "y": 2302,
+            "width": 135,
+            "height": 24,
+            "page": 1
+          },
+          "confidence": 0.9,
+          "pattern_name": "Numeric_ID",
+          "page": 1,
+          "context": [
+            "[1675072]"
+          ],
+          "metadata": {
+            "priority": 3
+          },
+          "score": 0.9,
+          "score_breakdown": {
+            "base": 0.9,
+            "shape": 0.0,
+            "density": 0.0,
+            "priority": 0.007142857142857143
+          },
+          "rank": 32,
+          "is_valid": true,
+          "validation_notes": [],
+          "adjusted_confidence": 0.9
+        }
+      ],
+      "confidence": 0.8,
+      "evidence": {},
+      "bounding_box": {
+        "x": 286,
+        "y": 2302,
+        "width": 135,
+        "height": 24,
+        "page": 1
+      },
+      "page": 1
+    },
+    {
+      "entity_id": "113f4a6c-083e-4207-b57e-bd8f9104e610",
+      "semantic_role": "UNKNOWN",
+      "party_role": null,
+      "value": "84715000",
+      "candidates": [
+        {
+          "candidate_id": "69ce8fc7-9266-49c1-8355-9ab83401edad",
+          "candidate_type": "IDENTIFIER",
+          "value": "84715000",
+          "raw_text": "84715000",
+          "bounding_box": {
+            "x": 696,
+            "y": 2564,
+            "width": 132,
+            "height": 20,
+            "page": 1
+          },
+          "confidence": 0.9,
+          "pattern_name": "Numeric_ID",
+          "page": 1,
+          "context": [
+            "84715000"
+          ],
+          "metadata": {
+            "priority": 3
+          },
+          "score": 0.9,
+          "score_breakdown": {
+            "base": 0.9,
+            "shape": 0.0,
+            "density": 0.0,
+            "priority": 0.007142857142857143
+          },
+          "rank": 33,
+          "is_valid": true,
+          "validation_notes": [],
+          "adjusted_confidence": 0.9
+        }
+      ],
+      "confidence": 0.8,
+      "evidence": {},
+      "bounding_box": {
+        "x": 696,
+        "y": 2564,
+        "width": 132,
+        "height": 20,
+        "page": 1
+      },
+      "page": 1
+    },
+    {
+      "entity_id": "b0587fbb-eff3-4ab1-99a3-184a940c0203",
+      "semantic_role": "UNKNOWN",
+      "party_role": "UNKNOWN",
+      "value": "info@robu.in",
+      "candidates": [
+        {
+          "candidate_id": "45ce4517-dc5a-4100-975b-35b84036be34",
+          "candidate_type": "IDENTIFIER",
+          "value": "info@robu.in",
+          "raw_text": "info@robu.in",
+          "bounding_box": {
+            "x": 1633,
+            "y": 407,
+            "width": 149,
+            "height": 22,
+            "page": 1
+          },
+          "confidence": 0.9,
+          "pattern_name": "Email",
+          "page": 1,
+          "context": [
+            "info@robu.in"
+          ],
+          "metadata": {
+            "priority": 12
+          },
+          "score": 0.9,
+          "score_breakdown": {
+            "base": 0.9,
+            "shape": 0.03,
+            "density": 0.0,
+            "priority": 0.039285714285714285
+          },
+          "rank": 34,
+          "is_valid": true,
+          "validation_notes": [],
+          "adjusted_confidence": 0.9
+        }
+      ],
+      "confidence": 0.9,
+      "evidence": {
+        "format": "email"
+      },
+      "bounding_box": {
+        "x": 1633,
+        "y": 407,
+        "width": 149,
+        "height": 22,
+        "page": 1
+      },
+      "page": 1
+    },
+    {
+      "entity_id": "28d138a6-591b-4554-b7de-b2881a488f1d",
+      "semantic_role": "UNKNOWN",
+      "party_role": "UNKNOWN",
+      "value": "sales@fosterbell.com",
+      "candidates": [
+        {
+          "candidate_id": "86c15adb-e909-42b9-b040-b4996d89d89c",
+          "candidate_type": "IDENTIFIER",
+          "value": "sales@fosterbell.com",
+          "raw_text": "sales@fosterbell.com",
+          "bounding_box": {
+            "x": 781,
+            "y": 968,
+            "width": 282,
+            "height": 20,
+            "page": 1
+          },
+          "confidence": 0.87,
+          "pattern_name": "Email",
+          "page": 1,
+          "context": [
+            "sales@fosterbell.com"
+          ],
+          "metadata": {
+            "priority": 12
+          },
+          "score": 0.9,
+          "score_breakdown": {
+            "base": 0.87,
+            "shape": 0.03,
+            "density": 0.0,
+            "priority": 0.039285714285714285
+          },
+          "rank": 36,
+          "is_valid": true,
+          "validation_notes": [
+            "outlier_penalty: -0.10"
+          ],
+          "adjusted_confidence": 0.8
+        }
+      ],
+      "confidence": 0.8,
+      "evidence": {
+        "format": "email"
+      },
+      "bounding_box": {
+        "x": 781,
+        "y": 968,
+        "width": 282,
+        "height": 20,
+        "page": 1
+      },
+      "page": 1
+    },
+    {
+      "entity_id": "df90b30a-2bf5-433f-9ee4-5cd23ef59431",
+      "semantic_role": "UNKNOWN",
+      "party_role": null,
+      "value": "192116",
+      "candidates": [
+        {
+          "candidate_id": "3c8844e1-7593-4089-ba00-9eb368742346",
+          "candidate_type": "IDENTIFIER",
+          "value": "192116",
+          "raw_text": "192116",
+          "bounding_box": {
+            "x": 1468,
+            "y": 1020,
+            "width": 265,
+            "height": 27,
+            "page": 1
+          },
+          "confidence": 0.9,
+          "pattern_name": "Numeric_ID",
+          "page": 1,
+          "context": [
+            "INV2324/192116"
+          ],
+          "metadata": {
+            "priority": 3
+          },
+          "score": 0.8871428571428571,
+          "score_breakdown": {
+            "base": 0.9,
+            "shape": 0.0,
+            "density": -0.02,
+            "priority": 0.007142857142857143
+          },
+          "rank": 38,
+          "is_valid": true,
+          "validation_notes": [],
+          "adjusted_confidence": 0.8871428571428571
+        }
+      ],
+      "confidence": 0.7871428571428571,
+      "evidence": {},
+      "bounding_box": {
+        "x": 1468,
+        "y": 1020,
+        "width": 265,
+        "height": 27,
+        "page": 1
+      },
+      "page": 1
+    },
+    {
+      "entity_id": "0ac0b948-f33b-4bc3-b80c-ab4c406c4dae",
+      "semantic_role": "UNKNOWN",
+      "party_role": null,
+      "value": "150000",
+      "candidates": [
+        {
+          "candidate_id": "475d3ce2-551a-4bf2-926d-9d1cbad73f7b",
+          "candidate_type": "IDENTIFIER",
+          "value": "150000",
+          "raw_text": "150000",
+          "bounding_box": {
+            "x": 915,
+            "y": 2564,
+            "width": 175,
+            "height": 20,
+            "page": 1
+          },
+          "confidence": 0.88,
+          "pattern_name": "Numeric_ID",
+          "page": 1,
+          "context": [
+            "2449.150000"
+          ],
+          "metadata": {
+            "priority": 3
+          },
+          "score": 0.8871428571428571,
+          "score_breakdown": {
+            "base": 0.88,
+            "shape": 0.0,
+            "density": 0.0,
+            "priority": 0.007142857142857143
+          },
+          "rank": 39,
+          "is_valid": true,
+          "validation_notes": [],
+          "adjusted_confidence": 0.8871428571428571
+        }
+      ],
+      "confidence": 0.7871428571428571,
+      "evidence": {},
+      "bounding_box": {
+        "x": 915,
+        "y": 2564,
+        "width": 175,
+        "height": 20,
+        "page": 1
+      },
+      "page": 1
+    },
+    {
+      "entity_id": "03c40d87-7b47-4a11-b1ed-2a8ad571bdb2",
+      "semantic_role": "UNKNOWN",
+      "party_role": null,
+      "value": "000000",
+      "candidates": [
+        {
+          "candidate_id": "fef797c7-e4fc-4ca7-929b-9ed6d96759d0",
+          "candidate_type": "IDENTIFIER",
+          "value": "000000",
+          "raw_text": "000000",
+          "bounding_box": {
+            "x": 966,
+            "y": 2785,
+            "width": 123,
+            "height": 20,
+            "page": 1
+          },
+          "confidence": 0.88,
+          "pattern_name": "Numeric_ID",
+          "page": 1,
+          "context": [
+            "0.000000"
+          ],
+          "metadata": {
+            "priority": 3
+          },
+          "score": 0.8871428571428571,
+          "score_breakdown": {
+            "base": 0.88,
+            "shape": 0.0,
+            "density": 0.0,
+            "priority": 0.007142857142857143
+          },
+          "rank": 40,
+          "is_valid": true,
+          "validation_notes": [],
+          "adjusted_confidence": 0.8871428571428571
+        }
+      ],
+      "confidence": 0.7871428571428571,
+      "evidence": {},
+      "bounding_box": {
+        "x": 966,
+        "y": 2785,
+        "width": 123,
+        "height": 20,
+        "page": 1
+      },
+      "page": 1
+    },
+    {
+      "entity_id": "e7cc1efe-99f5-4c30-ac2c-0fee2fa9ed9a",
+      "semantic_role": "UNKNOWN",
+      "party_role": null,
+      "value": "1813663",
+      "candidates": [
+        {
+          "candidate_id": "2e213c07-ba51-4751-b67e-25b7be10ba72",
+          "candidate_type": "IDENTIFIER",
+          "value": "1813663",
+          "raw_text": "1813663",
+          "bounding_box": {
+            "x": 1764,
+            "y": 866,
+            "width": 213,
+            "height": 35,
+            "page": 1
+          },
+          "confidence": 0.85,
+          "pattern_name": "Numeric_ID",
+          "page": 1,
+          "context": [
+            "1813663"
+          ],
+          "metadata": {
+            "priority": 3
+          },
+          "score": 0.8571428571428571,
+          "score_breakdown": {
+            "base": 0.85,
+            "shape": 0.0,
+            "density": 0.0,
+            "priority": 0.007142857142857143
+          },
+          "rank": 41,
+          "is_valid": true,
+          "validation_notes": [],
+          "adjusted_confidence": 0.8571428571428571
+        }
+      ],
+      "confidence": 0.7571428571428571,
+      "evidence": {},
+      "bounding_box": {
+        "x": 1764,
+        "y": 866,
+        "width": 213,
+        "height": 35,
+        "page": 1
+      },
+      "page": 1
+    },
+    {
+      "entity_id": "beb88252-d945-492b-bd3d-7bb6f95fa0c4",
+      "semantic_role": "UNKNOWN",
+      "party_role": null,
+      "value": "970000",
+      "candidates": [
+        {
+          "candidate_id": "efb0801c-874b-4a9c-b476-4730c7e04ad0",
+          "candidate_type": "IDENTIFIER",
+          "value": "970000",
+          "raw_text": "970000",
+          "bounding_box": {
+            "x": 934,
+            "y": 2302,
+            "width": 157,
+            "height": 20,
+            "page": 1
+          },
+          "confidence": 0.75,
+          "pattern_name": "Numeric_ID",
+          "page": 1,
+          "context": [
+            "227.970000"
+          ],
+          "metadata": {
+            "priority": 3
+          },
+          "score": 0.7571428571428571,
+          "score_breakdown": {
+            "base": 0.75,
+            "shape": 0.0,
+            "density": 0.0,
+            "priority": 0.007142857142857143
+          },
+          "rank": 42,
+          "is_valid": true,
+          "validation_notes": [],
+          "adjusted_confidence": 0.7571428571428571
+        }
+      ],
+      "confidence": 0.6571428571428571,
+      "evidence": {},
+      "bounding_box": {
+        "x": 934,
+        "y": 2302,
+        "width": 157,
+        "height": 20,
+        "page": 1
+      },
+      "page": 1
+    },
+    {
+      "entity_id": "67f7b251-31df-41cf-adaa-0c58e846031e",
+      "semantic_role": "TAX_AMOUNT",
+      "party_role": null,
+      "value": "9.0%",
+      "candidates": [
+        {
+          "candidate_id": "ee7a7b48-4211-4ec5-904b-322c66018ec1",
+          "candidate_type": "PERCENTAGE",
+          "value": "9.0%",
+          "raw_text": "9.0%",
+          "bounding_box": {
+            "x": 1761,
+            "y": 1377,
+            "width": 85,
+            "height": 24,
+            "page": 1
+          },
+          "confidence": 0.9,
+          "pattern_name": "Percent_Symbol",
+          "page": 1,
+          "context": [
+            "(9.0%)"
+          ],
+          "metadata": {
+            "priority": 10
+          },
+          "score": 0.9,
+          "score_breakdown": {
+            "base": 0.9,
+            "shape": 0.05,
+            "density": -0.02,
+            "priority": 0.03214285714285715
+          },
+          "rank": 1,
+          "is_valid": true,
+          "validation_notes": [
+            "calibration: -0.03"
+          ],
+          "adjusted_confidence": 0.87
+        }
+      ],
+      "confidence": 0.87,
+      "evidence": {
+        "type_inference": "percentage"
+      },
+      "bounding_box": {
+        "x": 1761,
+        "y": 1377,
+        "width": 85,
+        "height": 24,
+        "page": 1
+      },
+      "page": 1
+    },
+    {
+      "entity_id": "f24c3b46-965a-4a1a-b2fb-0320f47ae0ff",
+      "semantic_role": "TAX_AMOUNT",
+      "party_role": null,
+      "value": "(9.0%)",
+      "candidates": [
+        {
+          "candidate_id": "680093c5-592a-47c6-bd9a-6cbd3544b7ee",
+          "candidate_type": "PERCENTAGE",
+          "value": "(9.0%)",
+          "raw_text": "(9.0%)",
+          "bounding_box": {
+            "x": 1761,
+            "y": 1377,
+            "width": 85,
+            "height": 24,
+            "page": 1
+          },
+          "confidence": 0.9,
+          "pattern_name": "Percent_Parens",
+          "page": 1,
+          "context": [
+            "(9.0%)"
+          ],
+          "metadata": {
+            "priority": 10
+          },
+          "score": 0.9,
+          "score_breakdown": {
+            "base": 0.9,
+            "shape": 0.05,
+            "density": -0.02,
+            "priority": 0.03214285714285715
+          },
+          "rank": 15,
+          "is_valid": true,
+          "validation_notes": [
+            "calibration: -0.03"
+          ],
+          "adjusted_confidence": 0.87
+        }
+      ],
+      "confidence": 0.87,
+      "evidence": {
+        "type_inference": "percentage"
+      },
+      "bounding_box": {
+        "x": 1761,
+        "y": 1377,
+        "width": 85,
+        "height": 24,
+        "page": 1
+      },
+      "page": 1
+    },
+    {
+      "entity_id": "82c59ca9-e632-41d2-b7f1-ecd34c17d572",
+      "semantic_role": "TAX_AMOUNT",
+      "party_role": null,
+      "value": "5",
+      "candidates": [
+        {
+          "candidate_id": "b1db98c8-84c1-427e-8ca7-540159f7d0ee",
+          "candidate_type": "PERCENTAGE",
+          "value": "5",
+          "raw_text": "5",
+          "bounding_box": {
+            "x": 285,
+            "y": 1859,
+            "width": 149,
+            "height": 20,
+            "page": 1
+          },
+          "confidence": 0.9,
+          "pattern_name": "Tax_Rate_5",
+          "page": 1,
+          "context": [
+            "5.5x2.1mm"
+          ],
+          "metadata": {
+            "priority": 5
+          },
+          "score": 0.9,
+          "score_breakdown": {
+            "base": 0.9,
+            "shape": 0.02,
+            "density": 0.0,
+            "priority": 0.014285714285714285
+          },
+          "rank": 29,
+          "is_valid": true,
+          "validation_notes": [
+            "calibration: -0.03"
+          ],
+          "adjusted_confidence": 0.87
+        }
+      ],
+      "confidence": 0.87,
+      "evidence": {
+        "type_inference": "percentage"
+      },
+      "bounding_box": {
+        "x": 285,
+        "y": 1859,
+        "width": 149,
+        "height": 20,
+        "page": 1
+      },
+      "page": 1
+    },
+    {
+      "entity_id": "c33e0991-72e4-4829-9f69-2f09f1af51fc",
+      "semantic_role": "TAX_AMOUNT",
+      "party_role": null,
+      "value": "28",
+      "candidates": [
+        {
+          "candidate_id": "8a351b03-1672-4428-98a1-287243994375",
+          "candidate_type": "PERCENTAGE",
+          "value": "28",
+          "raw_text": "28",
+          "bounding_box": {
+            "x": 1779,
+            "y": 2041,
+            "width": 73,
+            "height": 20,
+            "page": 1
+          },
+          "confidence": 0.9,
+          "pattern_name": "Tax_Rate_28",
+          "page": 1,
+          "context": [
+            "28.91"
+          ],
+          "metadata": {
+            "priority": 5
+          },
+          "score": 0.9,
+          "score_breakdown": {
+            "base": 0.9,
+            "shape": 0.02,
+            "density": 0.0,
+            "priority": 0.014285714285714285
+          },
+          "rank": 31,
+          "is_valid": true,
+          "validation_notes": [
+            "calibration: -0.03"
+          ],
+          "adjusted_confidence": 0.87
+        }
+      ],
+      "confidence": 0.87,
+      "evidence": {
+        "type_inference": "percentage"
+      },
+      "bounding_box": {
+        "x": 1779,
+        "y": 2041,
+        "width": 73,
+        "height": 20,
+        "page": 1
+      },
+      "page": 1
+    },
+    {
+      "entity_id": "d3659134-0b13-4aee-90c1-a7667292a471",
+      "semantic_role": "TAX_AMOUNT",
+      "party_role": null,
+      "value": "9%",
+      "candidates": [
+        {
+          "candidate_id": "456b6904-6817-4ebe-a3d6-f93c13e0b94f",
+          "candidate_type": "PERCENTAGE",
+          "value": "9%",
+          "raw_text": "9%",
+          "bounding_box": {
+            "x": 477,
+            "y": 731,
+            "width": 40,
+            "height": 21,
+            "page": 2
+          },
+          "confidence": 0.9,
+          "pattern_name": "Percent_Symbol",
+          "page": 2,
+          "context": [
+            "9%"
+          ],
+          "metadata": {
+            "priority": 10
+          },
+          "score": 0.9,
+          "score_breakdown": {
+            "base": 0.9,
+            "shape": 0.05,
+            "density": 0.0,
+            "priority": 0.03214285714285715
+          },
+          "rank": 33,
+          "is_valid": true,
+          "validation_notes": [
+            "page_penalty: -0.03",
+            "calibration: -0.03"
+          ],
+          "adjusted_confidence": 0.84
+        }
+      ],
+      "confidence": 0.84,
+      "evidence": {
+        "type_inference": "percentage"
+      },
+      "bounding_box": {
+        "x": 477,
+        "y": 731,
+        "width": 40,
+        "height": 21,
+        "page": 2
+      },
+      "page": 2
+    },
+    {
+      "entity_id": "bcd1dbc9-1839-4287-bde9-eefe69ac669f",
+      "semantic_role": "UNKNOWN",
+      "party_role": null,
+      "value": "5Pcs",
+      "candidates": [
+        {
+          "candidate_id": "d0d00bb7-d27d-46fe-8304-1a5d190cd62d",
+          "candidate_type": "QUANTITY",
+          "value": "5Pcs",
+          "raw_text": "5Pcs",
+          "bounding_box": {
+            "x": 285,
+            "y": 1940,
+            "width": 75,
+            "height": 20,
+            "page": 1
+          },
+          "confidence": 0.9,
+          "pattern_name": "Nos_Suffix",
+          "page": 1,
+          "context": [
+            "-5Pcs."
+          ],
+          "metadata": {
+            "priority": 8
+          },
+          "score": 0.9,
+          "score_breakdown": {
+            "base": 0.9,
+            "shape": 0.03,
+            "density": 0.0,
+            "priority": 0.025
+          },
+          "rank": 1,
+          "is_valid": true,
+          "validation_notes": [
+            "outlier_penalty: -0.10",
+            "calibration: +0.05"
+          ],
+          "adjusted_confidence": 0.8500000000000001
+        }
+      ],
+      "confidence": 0.7500000000000001,
+      "evidence": {},
+      "bounding_box": {
+        "x": 285,
+        "y": 1940,
+        "width": 75,
+        "height": 20,
+        "page": 1
+      },
+      "page": 1
+    },
+    {
+      "entity_id": "93d669db-856f-45ae-9ea3-fefb22dc4f82",
+      "semantic_role": "UNKNOWN",
+      "party_role": null,
+      "value": "9",
+      "candidates": [
+        {
+          "candidate_id": "05ef2881-c9bc-44a7-bf37-6e0914c70273",
+          "candidate_type": "QUANTITY",
+          "value": "9",
+          "raw_text": "9",
+          "bounding_box": {
+            "x": 1601,
+            "y": 163,
+            "width": 14,
+            "height": 21,
+            "page": 1
+          },
+          "confidence": 0.9,
+          "pattern_name": "Single_Digit",
+          "page": 1,
+          "context": [
+            "9"
+          ],
+          "metadata": {
+            "priority": 2
+          },
+          "score": 0.9,
+          "score_breakdown": {
+            "base": 0.9,
+            "shape": 0.03,
+            "density": 0.0,
+            "priority": 0.0035714285714285713
+          },
+          "rank": 2,
+          "is_valid": true,
+          "validation_notes": [],
+          "adjusted_confidence": 0.9
+        }
+      ],
+      "confidence": 0.8,
+      "evidence": {},
+      "bounding_box": {
+        "x": 1601,
+        "y": 163,
+        "width": 14,
+        "height": 21,
+        "page": 1
+      },
+      "page": 1
+    },
+    {
+      "entity_id": "d3e550db-5dba-42c6-8573-f1e6c34d3859",
+      "semantic_role": "UNKNOWN",
+      "party_role": null,
+      "value": "1",
+      "candidates": [
+        {
+          "candidate_id": "49a720f4-8a0c-4375-8969-f0b6126be34a",
+          "candidate_type": "QUANTITY",
+          "value": "1",
+          "raw_text": "1",
+          "bounding_box": {
+            "x": 1764,
+            "y": 234,
+            "width": 50,
+            "height": 20,
+            "page": 1
+          },
+          "confidence": 0.9,
+          "pattern_name": "Single_Digit",
+          "page": 1,
+          "context": [
+            "78/1"
+          ],
+          "metadata": {
+            "priority": 2
+          },
+          "score": 0.9,
+          "score_breakdown": {
+            "base": 0.9,
+            "shape": 0.03,
+            "density": -0.02,
+            "priority": 0.0035714285714285713
+          },
+          "rank": 21,
+          "is_valid": true,
+          "validation_notes": [],
+          "adjusted_confidence": 0.9
+        }
+      ],
+      "confidence": 0.8,
+      "evidence": {},
+      "bounding_box": {
+        "x": 1764,
+        "y": 234,
+        "width": 50,
+        "height": 20,
+        "page": 1
+      },
+      "page": 1
+    },
+    {
+      "entity_id": "0f746ffa-1dbf-479d-9101-cbf15509c277",
+      "semantic_role": "UNKNOWN",
+      "party_role": null,
+      "value": "2",
+      "candidates": [
+        {
+          "candidate_id": "69e0f5ab-9948-4724-ac7b-befcff815975",
+          "candidate_type": "QUANTITY",
+          "value": "2",
+          "raw_text": "2",
+          "bounding_box": {
+            "x": 781,
+            "y": 728,
+            "width": 13,
+            "height": 20,
+            "page": 1
+          },
+          "confidence": 0.88,
+          "pattern_name": "Single_Digit",
+          "page": 1,
+          "context": [
+            "2"
+          ],
+          "metadata": {
+            "priority": 2
+          },
+          "score": 0.9,
+          "score_breakdown": {
+            "base": 0.88,
+            "shape": 0.03,
+            "density": 0.0,
+            "priority": 0.0035714285714285713
+          },
+          "rank": 33,
+          "is_valid": true,
+          "validation_notes": [],
+          "adjusted_confidence": 0.9
+        }
+      ],
+      "confidence": 0.8,
+      "evidence": {},
+      "bounding_box": {
+        "x": 781,
+        "y": 728,
+        "width": 13,
+        "height": 20,
+        "page": 1
+      },
+      "page": 1
+    },
+    {
+      "entity_id": "df25022f-ed2b-4d10-8e38-6148c2cbb6d6",
+      "semantic_role": "UNKNOWN",
+      "party_role": null,
+      "value": "3",
+      "candidates": [
+        {
+          "candidate_id": "2cdcf552-a09f-46c1-88c8-a397f75d8e0e",
+          "candidate_type": "QUANTITY",
+          "value": "3",
+          "raw_text": "3",
+          "bounding_box": {
+            "x": 1611,
+            "y": 716,
+            "width": 31,
+            "height": 49,
+            "page": 1
+          },
+          "confidence": 0.9,
+          "pattern_name": "Single_Digit",
+          "page": 1,
+          "context": [
+            "3"
+          ],
+          "metadata": {
+            "priority": 2
+          },
+          "score": 0.9,
+          "score_breakdown": {
+            "base": 0.9,
+            "shape": 0.03,
+            "density": 0.0,
+            "priority": 0.0035714285714285713
+          },
+          "rank": 39,
+          "is_valid": true,
+          "validation_notes": [],
+          "adjusted_confidence": 0.9
+        }
+      ],
+      "confidence": 0.8,
+      "evidence": {},
+      "bounding_box": {
+        "x": 1611,
+        "y": 716,
+        "width": 31,
+        "height": 49,
+        "page": 1
+      },
+      "page": 1
+    },
+    {
+      "entity_id": "5792b9b5-b073-4cf6-9031-3f34c600902b",
+      "semantic_role": "UNKNOWN",
+      "party_role": null,
+      "value": "4",
+      "candidates": [
+        {
+          "candidate_id": "1a1a1d56-035d-4093-a10f-3e0e992f065b",
+          "candidate_type": "QUANTITY",
+          "value": "4",
+          "raw_text": "4",
+          "bounding_box": {
+            "x": 1691,
+            "y": 717,
+            "width": 94,
+            "height": 53,
+            "page": 1
+          },
+          "confidence": 0.9,
+          "pattern_name": "Single_Digit",
+          "page": 1,
+          "context": [
+            "4/1"
+          ],
+          "metadata": {
+            "priority": 2
+          },
+          "score": 0.9,
+          "score_breakdown": {
+            "base": 0.9,
+            "shape": 0.03,
+            "density": -0.02,
+            "priority": 0.0035714285714285713
+          },
+          "rank": 45,
+          "is_valid": true,
+          "validation_notes": [],
+          "adjusted_confidence": 0.9
+        }
+      ],
+      "confidence": 0.8,
+      "evidence": {},
+      "bounding_box": {
+        "x": 1691,
+        "y": 717,
+        "width": 94,
+        "height": 53,
+        "page": 1
+      },
+      "page": 1
+    },
+    {
+      "entity_id": "33a87999-a8b4-4062-b739-6b3f55d4f0cb",
+      "semantic_role": "UNKNOWN",
+      "party_role": null,
+      "value": "6",
+      "candidates": [
+        {
+          "candidate_id": "0f9833c8-a764-41da-8f3a-4b9ace225c9f",
+          "candidate_type": "QUANTITY",
+          "value": "6",
+          "raw_text": "6",
+          "bounding_box": {
+            "x": 1957,
+            "y": 716,
+            "width": 33,
+            "height": 49,
+            "page": 1
+          },
+          "confidence": 0.9,
+          "pattern_name": "Single_Digit",
+          "page": 1,
+          "context": [
+            "6"
+          ],
+          "metadata": {
+            "priority": 2
+          },
+          "score": 0.9,
+          "score_breakdown": {
+            "base": 0.9,
+            "shape": 0.03,
+            "density": 0.0,
+            "priority": 0.0035714285714285713
+          },
+          "rank": 47,
+          "is_valid": true,
+          "validation_notes": [],
+          "adjusted_confidence": 0.9
+        }
+      ],
+      "confidence": 0.8,
+      "evidence": {},
+      "bounding_box": {
+        "x": 1957,
+        "y": 716,
+        "width": 33,
+        "height": 49,
+        "page": 1
+      },
+      "page": 1
+    },
+    {
+      "entity_id": "2e17ce4b-2895-41e2-92c5-52ed1bc6f978",
+      "semantic_role": "UNKNOWN",
+      "party_role": null,
+      "value": "5",
+      "candidates": [
+        {
+          "candidate_id": "a3ff80e6-824a-4360-903a-66d5dae9f49d",
+          "candidate_type": "QUANTITY",
+          "value": "5",
+          "raw_text": "5",
+          "bounding_box": {
+            "x": 285,
+            "y": 1859,
+            "width": 149,
+            "height": 20,
+            "page": 1
+          },
+          "confidence": 0.9,
+          "pattern_name": "Single_Digit",
+          "page": 1,
+          "context": [
+            "5.5x2.1mm"
+          ],
+          "metadata": {
+            "priority": 2
+          },
+          "score": 0.9,
+          "score_breakdown": {
+            "base": 0.9,
+            "shape": 0.03,
+            "density": 0.0,
+            "priority": 0.0035714285714285713
+          },
+          "rank": 49,
+          "is_valid": true,
+          "validation_notes": [],
+          "adjusted_confidence": 0.9
+        }
+      ],
+      "confidence": 0.8,
+      "evidence": {},
+      "bounding_box": {
+        "x": 285,
+        "y": 1859,
+        "width": 149,
+        "height": 20,
+        "page": 1
+      },
+      "page": 1
+    },
+    {
+      "entity_id": "cf6c8bc0-ff45-497f-b233-a3993435e32f",
+      "semantic_role": "UNKNOWN",
+      "party_role": null,
+      "value": "7",
+      "candidates": [
+        {
+          "candidate_id": "5c0fddc4-33e6-4ef5-8039-63dd8ba7e03f",
+          "candidate_type": "QUANTITY",
+          "value": "7",
+          "raw_text": "7",
+          "bounding_box": {
+            "x": 195,
+            "y": 2785,
+            "width": 12,
+            "height": 20,
+            "page": 1
+          },
+          "confidence": 0.9,
+          "pattern_name": "Single_Digit",
+          "page": 1,
+          "context": [
+            "7"
+          ],
+          "metadata": {
+            "priority": 2
+          },
+          "score": 0.9,
+          "score_breakdown": {
+            "base": 0.9,
+            "shape": 0.03,
+            "density": 0.0,
+            "priority": 0.0035714285714285713
+          },
+          "rank": 51,
+          "is_valid": true,
+          "validation_notes": [],
+          "adjusted_confidence": 0.9
+        }
+      ],
+      "confidence": 0.8,
+      "evidence": {},
+      "bounding_box": {
+        "x": 195,
+        "y": 2785,
+        "width": 12,
+        "height": 20,
+        "page": 1
+      },
+      "page": 1
+    },
+    {
+      "entity_id": "8852c1f7-48e3-4ddc-bb6c-114de2166ade",
+      "semantic_role": "UNKNOWN",
+      "party_role": null,
+      "value": "78",
+      "candidates": [
+        {
+          "candidate_id": "45885774-f9dd-4b38-b0d9-4c582e11c01f",
+          "candidate_type": "QUANTITY",
+          "value": "78",
+          "raw_text": "78",
+          "bounding_box": {
+            "x": 1764,
+            "y": 234,
+            "width": 50,
+            "height": 20,
+            "page": 1
+          },
+          "confidence": 0.9,
+          "pattern_name": "Double_Digit",
+          "page": 1,
+          "context": [
+            "78/1"
+          ],
+          "metadata": {
+            "priority": 3
+          },
+          "score": 0.9,
+          "score_breakdown": {
+            "base": 0.9,
+            "shape": 0.03,
+            "density": -0.02,
+            "priority": 0.007142857142857143
+          },
+          "rank": 53,
+          "is_valid": true,
+          "validation_notes": [],
+          "adjusted_confidence": 0.9
+        }
+      ],
+      "confidence": 0.8,
+      "evidence": {},
+      "bounding_box": {
+        "x": 1764,
+        "y": 234,
+        "width": 50,
+        "height": 20,
+        "page": 1
+      },
+      "page": 1
+    },
+    {
+      "entity_id": "a35282cc-fc0f-40b0-a247-870e0313beea",
+      "semantic_role": "UNKNOWN",
+      "party_role": null,
+      "value": "27",
+      "candidates": [
+        {
+          "candidate_id": "356f8e56-5e4f-44cf-9343-7a34d7825c99",
+          "candidate_type": "QUANTITY",
+          "value": "27",
+          "raw_text": "27",
+          "bounding_box": {
+            "x": 427,
+            "y": 1112,
+            "width": 30,
+            "height": 20,
+            "page": 1
+          },
+          "confidence": 0.9,
+          "pattern_name": "Double_Digit",
+          "page": 1,
+          "context": [
+            "27"
+          ],
+          "metadata": {
+            "priority": 3
+          },
+          "score": 0.9,
+          "score_breakdown": {
+            "base": 0.9,
+            "shape": 0.03,
+            "density": 0.0,
+            "priority": 0.007142857142857143
+          },
+          "rank": 54,
+          "is_valid": true,
+          "validation_notes": [],
+          "adjusted_confidence": 0.9
+        }
+      ],
+      "confidence": 0.8,
+      "evidence": {},
+      "bounding_box": {
+        "x": 427,
+        "y": 1112,
+        "width": 30,
+        "height": 20,
+        "page": 1
+      },
+      "page": 1
+    },
+    {
+      "entity_id": "fe9f38ac-d940-47b9-b554-f8ccbcfca599",
+      "semantic_role": "UNKNOWN",
+      "party_role": null,
+      "value": "38",
+      "candidates": [
+        {
+          "candidate_id": "c276e526-5013-4261-a4f6-1547b49b8a2d",
+          "candidate_type": "QUANTITY",
+          "value": "38",
+          "raw_text": "38",
+          "bounding_box": {
+            "x": 950,
+            "y": 1337,
+            "width": 140,
+            "height": 20,
+            "page": 1
+          },
+          "confidence": 0.9,
+          "pattern_name": "Double_Digit",
+          "page": 1,
+          "context": [
+            "38.140000"
+          ],
+          "metadata": {
+            "priority": 3
+          },
+          "score": 0.9,
+          "score_breakdown": {
+            "base": 0.9,
+            "shape": 0.03,
+            "density": 0.0,
+            "priority": 0.007142857142857143
+          },
+          "rank": 55,
+          "is_valid": true,
+          "validation_notes": [],
+          "adjusted_confidence": 0.9
+        }
+      ],
+      "confidence": 0.8,
+      "evidence": {},
+      "bounding_box": {
+        "x": 950,
+        "y": 1337,
+        "width": 140,
+        "height": 20,
+        "page": 1
+      },
+      "page": 1
+    },
+    {
+      "entity_id": "d6af4695-15ad-47dc-a6bd-8b87f6a76529",
+      "semantic_role": "UNKNOWN",
+      "party_role": null,
+      "value": "14",
+      "candidates": [
+        {
+          "candidate_id": "8dca38cd-7ec2-4a7f-a1f6-e23dcc8e49d0",
+          "candidate_type": "QUANTITY",
+          "value": "14",
+          "raw_text": "14",
+          "bounding_box": {
+            "x": 1598,
+            "y": 1337,
+            "width": 73,
+            "height": 20,
+            "page": 1
+          },
+          "confidence": 0.9,
+          "pattern_name": "Double_Digit",
+          "page": 1,
+          "context": [
+            "38.14"
+          ],
+          "metadata": {
+            "priority": 3
+          },
+          "score": 0.9,
+          "score_breakdown": {
+            "base": 0.9,
+            "shape": 0.03,
+            "density": -0.02,
+            "priority": 0.007142857142857143
+          },
+          "rank": 59,
+          "is_valid": true,
+          "validation_notes": [],
+          "adjusted_confidence": 0.9
+        }
+      ],
+      "confidence": 0.8,
+      "evidence": {},
+      "bounding_box": {
+        "x": 1598,
+        "y": 1337,
+        "width": 73,
+        "height": 20,
+        "page": 1
+      },
+      "page": 1
+    },
+    {
+      "entity_id": "e5e12b6b-4d5b-4033-b946-4557732aabed",
+      "semantic_role": "UNKNOWN",
+      "party_role": null,
+      "value": "43",
+      "candidates": [
+        {
+          "candidate_id": "526b8722-b428-460d-b405-9dd99ee37c8c",
+          "candidate_type": "QUANTITY",
+          "value": "43",
+          "raw_text": "43",
+          "bounding_box": {
+            "x": 1789,
+            "y": 1337,
+            "width": 55,
+            "height": 20,
+            "page": 1
+          },
+          "confidence": 0.9,
+          "pattern_name": "Double_Digit",
+          "page": 1,
+          "context": [
+            "3.43"
+          ],
+          "metadata": {
+            "priority": 3
+          },
+          "score": 0.9,
+          "score_breakdown": {
+            "base": 0.9,
+            "shape": 0.03,
+            "density": -0.02,
+            "priority": 0.007142857142857143
+          },
+          "rank": 61,
+          "is_valid": true,
+          "validation_notes": [],
+          "adjusted_confidence": 0.9
+        }
+      ],
+      "confidence": 0.8,
+      "evidence": {},
+      "bounding_box": {
+        "x": 1789,
+        "y": 1337,
+        "width": 55,
+        "height": 20,
+        "page": 1
+      },
+      "page": 1
+    },
+    {
+      "entity_id": "64d3b428-fa8b-40d1-b5c3-af8405831afb",
+      "semantic_role": "UNKNOWN",
+      "party_role": null,
+      "value": "33",
+      "candidates": [
+        {
+          "candidate_id": "e35ce02f-21c4-470a-930c-01a8a4312dbf",
+          "candidate_type": "QUANTITY",
+          "value": "33",
+          "raw_text": "33",
+          "bounding_box": {
+            "x": 950,
+            "y": 1558,
+            "width": 140,
+            "height": 20,
+            "page": 1
+          },
+          "confidence": 0.9,
+          "pattern_name": "Double_Digit",
+          "page": 1,
+          "context": [
+            "33.050000"
+          ],
+          "metadata": {
+            "priority": 3
+          },
+          "score": 0.9,
+          "score_breakdown": {
+            "base": 0.9,
+            "shape": 0.03,
+            "density": 0.0,
+            "priority": 0.007142857142857143
+          },
+          "rank": 67,
+          "is_valid": true,
+          "validation_notes": [],
+          "adjusted_confidence": 0.9
+        }
+      ],
+      "confidence": 0.8,
+      "evidence": {},
+      "bounding_box": {
+        "x": 950,
+        "y": 1558,
+        "width": 140,
+        "height": 20,
+        "page": 1
+      },
+      "page": 1
+    },
+    {
+      "entity_id": "3ce6e982-88ab-4161-9dd9-a6435622b15b",
+      "semantic_role": "UNKNOWN",
+      "party_role": null,
+      "value": "05",
+      "candidates": [
+        {
+          "candidate_id": "bf6ab836-4570-476e-9b5f-b434b21825d5",
+          "candidate_type": "QUANTITY",
+          "value": "05",
+          "raw_text": "05",
+          "bounding_box": {
+            "x": 1598,
+            "y": 1558,
+            "width": 72,
+            "height": 20,
+            "page": 1
+          },
+          "confidence": 0.9,
+          "pattern_name": "Double_Digit",
+          "page": 1,
+          "context": [
+            "33.05"
+          ],
+          "metadata": {
+            "priority": 3
+          },
+          "score": 0.9,
+          "score_breakdown": {
+            "base": 0.9,
+            "shape": 0.03,
+            "density": -0.02,
+            "priority": 0.007142857142857143
+          },
+          "rank": 69,
+          "is_valid": true,
+          "validation_notes": [],
+          "adjusted_confidence": 0.9
+        }
+      ],
+      "confidence": 0.8,
+      "evidence": {},
+      "bounding_box": {
+        "x": 1598,
+        "y": 1558,
+        "width": 72,
+        "height": 20,
+        "page": 1
+      },
+      "page": 1
+    },
+    {
+      "entity_id": "71c47440-b712-43cc-802d-a15116cac493",
+      "semantic_role": "UNKNOWN",
+      "party_role": null,
+      "value": "39",
+      "candidates": [
+        {
+          "candidate_id": "7316e4cb-b073-408f-81d7-2fe8dfdf5243",
+          "candidate_type": "QUANTITY",
+          "value": "39",
+          "raw_text": "39",
+          "bounding_box": {
+            "x": 2212,
+            "y": 1558,
+            "width": 73,
+            "height": 20,
+            "page": 1
+          },
+          "confidence": 0.9,
+          "pattern_name": "Double_Digit",
+          "page": 1,
+          "context": [
+            "39.00"
+          ],
+          "metadata": {
+            "priority": 3
+          },
+          "score": 0.9,
+          "score_breakdown": {
+            "base": 0.9,
+            "shape": 0.03,
+            "density": -0.02,
+            "priority": 0.007142857142857143
+          },
+          "rank": 70,
+          "is_valid": true,
+          "validation_notes": [],
+          "adjusted_confidence": 0.9
+        }
+      ],
+      "confidence": 0.8,
+      "evidence": {},
+      "bounding_box": {
+        "x": 2212,
+        "y": 1558,
+        "width": 73,
+        "height": 20,
+        "page": 1
+      },
+      "page": 1
+    },
+    {
+      "entity_id": "14e20f56-2d3e-40ed-a2ae-553900a93cc6",
+      "semantic_role": "UNKNOWN",
+      "party_role": null,
+      "value": "19",
+      "candidates": [
+        {
+          "candidate_id": "826ec588-9389-462e-b3a2-37175a34ab7e",
+          "candidate_type": "QUANTITY",
+          "value": "19",
+          "raw_text": "19",
+          "bounding_box": {
+            "x": 1582,
+            "y": 2041,
+            "width": 90,
+            "height": 20,
+            "page": 1
+          },
+          "confidence": 0.9,
+          "pattern_name": "Double_Digit",
+          "page": 1,
+          "context": [
+            "321.19"
+          ],
+          "metadata": {
+            "priority": 3
+          },
+          "score": 0.9,
+          "score_breakdown": {
+            "base": 0.9,
+            "shape": 0.03,
+            "density": -0.02,
+            "priority": 0.007142857142857143
+          },
+          "rank": 71,
+          "is_valid": true,
+          "validation_notes": [],
+          "adjusted_confidence": 0.9
+        }
+      ],
+      "confidence": 0.8,
+      "evidence": {},
+      "bounding_box": {
+        "x": 1582,
+        "y": 2041,
+        "width": 90,
+        "height": 20,
+        "page": 1
+      },
+      "page": 1
+    },
+    {
+      "entity_id": "700bf597-bb47-4f6b-aaf3-7a700cd67be0",
+      "semantic_role": "UNKNOWN",
+      "party_role": null,
+      "value": "28",
+      "candidates": [
+        {
+          "candidate_id": "f0177b3c-28a7-4d39-82b7-daa77786d6e3",
+          "candidate_type": "QUANTITY",
+          "value": "28",
+          "raw_text": "28",
+          "bounding_box": {
+            "x": 1779,
+            "y": 2041,
+            "width": 73,
+            "height": 20,
+            "page": 1
+          },
+          "confidence": 0.9,
+          "pattern_name": "Double_Digit",
+          "page": 1,
+          "context": [
+            "28.91"
+          ],
+          "metadata": {
+            "priority": 3
+          },
+          "score": 0.9,
+          "score_breakdown": {
+            "base": 0.9,
+            "shape": 0.03,
+            "density": -0.02,
+            "priority": 0.007142857142857143
+          },
+          "rank": 72,
+          "is_valid": true,
+          "validation_notes": [],
+          "adjusted_confidence": 0.9
+        }
+      ],
+      "confidence": 0.8,
+      "evidence": {},
+      "bounding_box": {
+        "x": 1779,
+        "y": 2041,
+        "width": 73,
+        "height": 20,
+        "page": 1
+      },
+      "page": 1
+    },
+    {
+      "entity_id": "ed0c4a20-9c4d-45b3-be75-95ddf0fbd7e7",
+      "semantic_role": "UNKNOWN",
+      "party_role": null,
+      "value": "91",
+      "candidates": [
+        {
+          "candidate_id": "05bfe6e1-ab5f-45d5-b325-8a63c51e8c00",
+          "candidate_type": "QUANTITY",
+          "value": "91",
+          "raw_text": "91",
+          "bounding_box": {
+            "x": 1779,
+            "y": 2041,
+            "width": 73,
+            "height": 20,
+            "page": 1
+          },
+          "confidence": 0.9,
+          "pattern_name": "Double_Digit",
+          "page": 1,
+          "context": [
+            "28.91"
+          ],
+          "metadata": {
+            "priority": 3
+          },
+          "score": 0.9,
+          "score_breakdown": {
+            "base": 0.9,
+            "shape": 0.03,
+            "density": -0.02,
+            "priority": 0.007142857142857143
+          },
+          "rank": 74,
+          "is_valid": true,
+          "validation_notes": [],
+          "adjusted_confidence": 0.9
+        }
+      ],
+      "confidence": 0.8,
+      "evidence": {},
+      "bounding_box": {
+        "x": 1779,
+        "y": 2041,
+        "width": 73,
+        "height": 20,
+        "page": 1
+      },
+      "page": 1
+    },
+    {
+      "entity_id": "a7009e92-ecde-4b13-8138-e2a5290c8d8a",
+      "semantic_role": "UNKNOWN",
+      "party_role": null,
+      "value": "20",
+      "candidates": [
+        {
+          "candidate_id": "5076631d-be88-4e17-933d-168887e33dc7",
+          "candidate_type": "QUANTITY",
+          "value": "20",
+          "raw_text": "20",
+          "bounding_box": {
+            "x": 1779,
+            "y": 2302,
+            "width": 72,
+            "height": 20,
+            "page": 1
+          },
+          "confidence": 0.9,
+          "pattern_name": "Double_Digit",
+          "page": 1,
+          "context": [
+            "20.52"
+          ],
+          "metadata": {
+            "priority": 3
+          },
+          "score": 0.9,
+          "score_breakdown": {
+            "base": 0.9,
+            "shape": 0.03,
+            "density": -0.02,
+            "priority": 0.007142857142857143
+          },
+          "rank": 76,
+          "is_valid": true,
+          "validation_notes": [],
+          "adjusted_confidence": 0.9
+        }
+      ],
+      "confidence": 0.8,
+      "evidence": {},
+      "bounding_box": {
+        "x": 1779,
+        "y": 2302,
+        "width": 72,
+        "height": 20,
+        "page": 1
+      },
+      "page": 1
+    },
+    {
+      "entity_id": "6b32bd19-487e-4fb3-9773-3b4f9aba4b61",
+      "semantic_role": "UNKNOWN",
+      "party_role": null,
+      "value": "52",
+      "candidates": [
+        {
+          "candidate_id": "bd0a052f-eb3f-44e5-821f-aa17cd41142c",
+          "candidate_type": "QUANTITY",
+          "value": "52",
+          "raw_text": "52",
+          "bounding_box": {
+            "x": 1779,
+            "y": 2302,
+            "width": 72,
+            "height": 20,
+            "page": 1
+          },
+          "confidence": 0.9,
+          "pattern_name": "Double_Digit",
+          "page": 1,
+          "context": [
+            "20.52"
+          ],
+          "metadata": {
+            "priority": 3
+          },
+          "score": 0.9,
+          "score_breakdown": {
+            "base": 0.9,
+            "shape": 0.03,
+            "density": -0.02,
+            "priority": 0.007142857142857143
+          },
+          "rank": 78,
+          "is_valid": true,
+          "validation_notes": [],
+          "adjusted_confidence": 0.9
+        }
+      ],
+      "confidence": 0.8,
+      "evidence": {},
+      "bounding_box": {
+        "x": 1779,
+        "y": 2302,
+        "width": 72,
+        "height": 20,
+        "page": 1
+      },
+      "page": 1
+    },
+    {
+      "entity_id": "0d26749f-c568-46d8-b725-b159565e3204",
+      "semantic_role": "UNKNOWN",
+      "party_role": null,
+      "value": "005",
+      "candidates": [
+        {
+          "candidate_id": "b13a4dd4-e0b1-4691-95ec-c2c3aeba52ce",
+          "candidate_type": "QUANTITY",
+          "value": "005",
+          "raw_text": "005",
+          "bounding_box": {
+            "x": 417,
+            "y": 1819,
+            "width": 95,
+            "height": 20,
+            "page": 1
+          },
+          "confidence": 0.9,
+          "pattern_name": "Triple_Digit",
+          "page": 1,
+          "context": [
+            "DC-005"
+          ],
+          "metadata": {
+            "priority": 3
+          },
+          "score": 0.9,
+          "score_breakdown": {
+            "base": 0.9,
+            "shape": 0.03,
+            "density": 0.0,
+            "priority": 0.007142857142857143
+          },
+          "rank": 80,
+          "is_valid": true,
+          "validation_notes": [],
+          "adjusted_confidence": 0.9
+        }
+      ],
+      "confidence": 0.8,
+      "evidence": {},
+      "bounding_box": {
+        "x": 417,
+        "y": 1819,
+        "width": 95,
+        "height": 20,
+        "page": 1
+      },
+      "page": 1
+    },
+    {
+      "entity_id": "751b38b7-6e0a-4125-8f01-c5b911ae5550",
+      "semantic_role": "UNKNOWN",
+      "party_role": null,
+      "value": "321",
+      "candidates": [
+        {
+          "candidate_id": "65701ce0-9538-4cd5-9e7b-d0722aa43789",
+          "candidate_type": "QUANTITY",
+          "value": "321",
+          "raw_text": "321",
+          "bounding_box": {
+            "x": 934,
+            "y": 2041,
+            "width": 157,
+            "height": 20,
+            "page": 1
+          },
+          "confidence": 0.9,
+          "pattern_name": "Triple_Digit",
+          "page": 1,
+          "context": [
+            "321.190000"
+          ],
+          "metadata": {
+            "priority": 3
+          },
+          "score": 0.9,
+          "score_breakdown": {
+            "base": 0.9,
+            "shape": 0.0,
+            "density": 0.0,
+            "priority": 0.007142857142857143
+          },
+          "rank": 81,
+          "is_valid": true,
+          "validation_notes": [],
+          "adjusted_confidence": 0.9
+        }
+      ],
+      "confidence": 0.8,
+      "evidence": {},
+      "bounding_box": {
+        "x": 934,
+        "y": 2041,
+        "width": 157,
+        "height": 20,
+        "page": 1
+      },
+      "page": 1
+    },
+    {
+      "entity_id": "482c0c65-b454-47f6-85aa-5d298b484077",
+      "semantic_role": "UNKNOWN",
+      "party_role": null,
+      "value": "68",
+      "candidates": [
+        {
+          "candidate_id": "75ce8e53-98b8-42fe-8fbd-be6ae802c3bc",
+          "candidate_type": "QUANTITY",
+          "value": "68",
+          "raw_text": "68",
+          "bounding_box": {
+            "x": 1118,
+            "y": 731,
+            "width": 90,
+            "height": 21,
+            "page": 2
+          },
+          "confidence": 0.9,
+          "pattern_name": "Double_Digit",
+          "page": 2,
+          "context": [
+            "279.68"
+          ],
+          "metadata": {
+            "priority": 3
+          },
+          "score": 0.9,
+          "score_breakdown": {
+            "base": 0.9,
+            "shape": 0.03,
+            "density": -0.02,
+            "priority": 0.007142857142857143
+          },
+          "rank": 82,
+          "is_valid": true,
+          "validation_notes": [
+            "page_penalty: -0.03"
+          ],
+          "adjusted_confidence": 0.87
+        }
+      ],
+      "confidence": 0.77,
+      "evidence": {},
+      "bounding_box": {
+        "x": 1118,
+        "y": 731,
+        "width": 90,
+        "height": 21,
+        "page": 2
+      },
+      "page": 2
+    },
+    {
+      "entity_id": "551251f5-e1e2-4bbf-834e-a6d9fe5c9d0c",
+      "semantic_role": "UNKNOWN",
+      "party_role": null,
+      "value": "36",
+      "candidates": [
+        {
+          "candidate_id": "d7dcf403-66ed-4aaa-a482-92137dc5bd85",
+          "candidate_type": "QUANTITY",
+          "value": "36",
+          "raw_text": "36",
+          "bounding_box": {
+            "x": 2196,
+            "y": 720,
+            "width": 89,
+            "height": 20,
+            "page": 2
+          },
+          "confidence": 0.9,
+          "pattern_name": "Double_Digit",
+          "page": 2,
+          "context": [
+            "559.36"
+          ],
+          "metadata": {
+            "priority": 3
+          },
+          "score": 0.9,
+          "score_breakdown": {
+            "base": 0.9,
+            "shape": 0.03,
+            "density": -0.02,
+            "priority": 0.007142857142857143
+          },
+          "rank": 84,
+          "is_valid": true,
+          "validation_notes": [
+            "page_penalty: -0.03"
+          ],
+          "adjusted_confidence": 0.87
+        }
+      ],
+      "confidence": 0.77,
+      "evidence": {},
+      "bounding_box": {
+        "x": 2196,
+        "y": 720,
+        "width": 89,
+        "height": 20,
+        "page": 2
+      },
+      "page": 2
+    },
+    {
+      "entity_id": "4224e309-8a99-466d-bef7-6f5a31666b55",
+      "semantic_role": "UNKNOWN",
+      "party_role": null,
+      "value": "45",
+      "candidates": [
+        {
+          "candidate_id": "45f77dd7-197b-450f-84a0-3b1496fa23a0",
+          "candidate_type": "QUANTITY",
+          "value": "45",
+          "raw_text": "45",
+          "bounding_box": {
+            "x": 2211,
+            "y": 1337,
+            "width": 74,
+            "height": 20,
+            "page": 1
+          },
+          "confidence": 0.88,
+          "pattern_name": "Double_Digit",
+          "page": 1,
+          "context": [
+            "45.00"
+          ],
+          "metadata": {
+            "priority": 3
+          },
+          "score": 0.8971428571428571,
+          "score_breakdown": {
+            "base": 0.88,
+            "shape": 0.03,
+            "density": -0.02,
+            "priority": 0.007142857142857143
+          },
+          "rank": 85,
+          "is_valid": true,
+          "validation_notes": [],
+          "adjusted_confidence": 0.8971428571428571
+        }
+      ],
+      "confidence": 0.7971428571428572,
+      "evidence": {},
+      "bounding_box": {
+        "x": 2211,
+        "y": 1337,
+        "width": 74,
+        "height": 20,
+        "page": 1
+      },
+      "page": 1
+    },
+    {
+      "entity_id": "b1c54dd4-ac7d-416d-acd3-2a04b667a02f",
+      "semantic_role": "UNKNOWN",
+      "party_role": null,
+      "value": "15",
+      "candidates": [
+        {
+          "candidate_id": "a4b01c61-17ed-4639-9f4c-a5abfc5b17c4",
+          "candidate_type": "QUANTITY",
+          "value": "15",
+          "raw_text": "15",
+          "bounding_box": {
+            "x": 1555,
+            "y": 2564,
+            "width": 115,
+            "height": 23,
+            "page": 1
+          },
+          "confidence": 0.9,
+          "pattern_name": "Double_Digit",
+          "page": 1,
+          "context": [
+            "2,449.15"
+          ],
+          "metadata": {
+            "priority": 3
+          },
+          "score": 0.8971428571428571,
+          "score_breakdown": {
+            "base": 0.9,
+            "shape": 0.03,
+            "density": -0.04,
+            "priority": 0.007142857142857143
+          },
+          "rank": 87,
+          "is_valid": true,
+          "validation_notes": [],
+          "adjusted_confidence": 0.8971428571428571
+        }
+      ],
+      "confidence": 0.7971428571428572,
+      "evidence": {},
+      "bounding_box": {
+        "x": 1555,
+        "y": 2564,
+        "width": 115,
+        "height": 23,
+        "page": 1
+      },
+      "page": 1
+    },
+    {
+      "entity_id": "2d4642fb-5b84-4d4e-8798-c72afac4b214",
+      "semantic_role": "UNKNOWN",
+      "party_role": null,
+      "value": "64",
+      "candidates": [
+        {
+          "candidate_id": "6089febf-c8f3-442f-b629-2c0e903933a2",
+          "candidate_type": "QUANTITY",
+          "value": "64",
+          "raw_text": "64",
+          "bounding_box": {
+            "x": 2169,
+            "y": 619,
+            "width": 116,
+            "height": 23,
+            "page": 2
+          },
+          "confidence": 0.9,
+          "pattern_name": "Double_Digit",
+          "page": 2,
+          "context": [
+            "3,107.64"
+          ],
+          "metadata": {
+            "priority": 3
+          },
+          "score": 0.8971428571428571,
+          "score_breakdown": {
+            "base": 0.9,
+            "shape": 0.03,
+            "density": -0.04,
+            "priority": 0.007142857142857143
+          },
+          "rank": 88,
+          "is_valid": true,
+          "validation_notes": [
+            "page_penalty: -0.03"
+          ],
+          "adjusted_confidence": 0.8671428571428571
+        }
+      ],
+      "confidence": 0.7671428571428571,
+      "evidence": {},
+      "bounding_box": {
+        "x": 2169,
+        "y": 619,
+        "width": 116,
+        "height": 23,
+        "page": 2
+      },
+      "page": 2
+    },
+    {
+      "entity_id": "ecd2d3d0-2903-4ddd-9e87-781ef2b3abb6",
+      "semantic_role": "UNKNOWN",
+      "party_role": null,
+      "value": "00",
+      "candidates": [
+        {
+          "candidate_id": "cfee007b-924b-47ae-82a0-f29b373075b6",
+          "candidate_type": "QUANTITY",
+          "value": "00",
+          "raw_text": "00",
+          "bounding_box": {
+            "x": 1201,
+            "y": 1337,
+            "width": 55,
+            "height": 20,
+            "page": 1
+          },
+          "confidence": 0.9,
+          "pattern_name": "Double_Digit",
+          "page": 1,
+          "context": [
+            "1.00"
+          ],
+          "metadata": {
+            "priority": 3
+          },
+          "score": 0.8871428571428571,
+          "score_breakdown": {
+            "base": 0.9,
+            "shape": 0.0,
+            "density": -0.02,
+            "priority": 0.007142857142857143
+          },
+          "rank": 93,
+          "is_valid": true,
+          "validation_notes": [],
+          "adjusted_confidence": 0.8871428571428571
+        }
+      ],
+      "confidence": 0.7871428571428571,
+      "evidence": {},
+      "bounding_box": {
+        "x": 1201,
+        "y": 1337,
+        "width": 55,
+        "height": 20,
+        "page": 1
+      },
+      "page": 1
+    },
+    {
+      "entity_id": "a2e67b45-2522-4e44-a748-721c988a7d02",
+      "semantic_role": "UNKNOWN",
+      "party_role": null,
+      "value": "379",
+      "candidates": [
+        {
+          "candidate_id": "ff708a77-a496-4640-8acf-cb8b50bce9f1",
+          "candidate_type": "QUANTITY",
+          "value": "379",
+          "raw_text": "379",
+          "bounding_box": {
+            "x": 2196,
+            "y": 2041,
+            "width": 89,
+            "height": 20,
+            "page": 1
+          },
+          "confidence": 0.9,
+          "pattern_name": "Triple_Digit",
+          "page": 1,
+          "context": [
+            "379.00"
+          ],
+          "metadata": {
+            "priority": 3
+          },
+          "score": 0.8871428571428571,
+          "score_breakdown": {
+            "base": 0.9,
+            "shape": 0.0,
+            "density": -0.02,
+            "priority": 0.007142857142857143
+          },
+          "rank": 104,
+          "is_valid": true,
+          "validation_notes": [],
+          "adjusted_confidence": 0.8871428571428571
+        }
+      ],
+      "confidence": 0.7871428571428571,
+      "evidence": {},
+      "bounding_box": {
+        "x": 2196,
+        "y": 2041,
+        "width": 89,
+        "height": 20,
+        "page": 1
+      },
+      "page": 1
+    },
+    {
+      "entity_id": "b01a6406-3f32-4800-8893-17a7d15bf569",
+      "semantic_role": "UNKNOWN",
+      "party_role": null,
+      "value": "269",
+      "candidates": [
+        {
+          "candidate_id": "5c78b81d-cef3-4f90-9628-ddcabce902c9",
+          "candidate_type": "QUANTITY",
+          "value": "269",
+          "raw_text": "269",
+          "bounding_box": {
+            "x": 2196,
+            "y": 2302,
+            "width": 89,
+            "height": 20,
+            "page": 1
+          },
+          "confidence": 0.9,
+          "pattern_name": "Triple_Digit",
+          "page": 1,
+          "context": [
+            "269.00"
+          ],
+          "metadata": {
+            "priority": 3
+          },
+          "score": 0.8871428571428571,
+          "score_breakdown": {
+            "base": 0.9,
+            "shape": 0.0,
+            "density": -0.02,
+            "priority": 0.007142857142857143
+          },
+          "rank": 105,
+          "is_valid": true,
+          "validation_notes": [],
+          "adjusted_confidence": 0.8871428571428571
+        }
+      ],
+      "confidence": 0.7871428571428571,
+      "evidence": {},
+      "bounding_box": {
+        "x": 2196,
+        "y": 2302,
+        "width": 89,
+        "height": 20,
+        "page": 1
+      },
+      "page": 1
+    },
+    {
+      "entity_id": "60ece688-972d-48ec-9e3b-4aba554c47be",
+      "semantic_role": "UNKNOWN",
+      "party_role": null,
+      "value": "220",
+      "candidates": [
+        {
+          "candidate_id": "40782f63-223b-484d-a4f4-8c6fe7541c83",
+          "candidate_type": "QUANTITY",
+          "value": "220",
+          "raw_text": "220",
+          "bounding_box": {
+            "x": 1972,
+            "y": 2564,
+            "width": 89,
+            "height": 20,
+            "page": 1
+          },
+          "confidence": 0.9,
+          "pattern_name": "Triple_Digit",
+          "page": 1,
+          "context": [
+            "220.43"
+          ],
+          "metadata": {
+            "priority": 3
+          },
+          "score": 0.8871428571428571,
+          "score_breakdown": {
+            "base": 0.9,
+            "shape": 0.0,
+            "density": -0.02,
+            "priority": 0.007142857142857143
+          },
+          "rank": 106,
+          "is_valid": true,
+          "validation_notes": [],
+          "adjusted_confidence": 0.8871428571428571
+        }
+      ],
+      "confidence": 0.7871428571428571,
+      "evidence": {},
+      "bounding_box": {
+        "x": 1972,
+        "y": 2564,
+        "width": 89,
+        "height": 20,
+        "page": 1
+      },
+      "page": 1
+    },
+    {
+      "entity_id": "8e769ddc-3d87-4556-8f38-5c1f32c8a646",
+      "semantic_role": "UNKNOWN",
+      "party_role": null,
+      "value": "000",
+      "candidates": [
+        {
+          "candidate_id": "cae608ed-8504-4e29-80d7-8dacb69d1ba0",
+          "candidate_type": "QUANTITY",
+          "value": "000",
+          "raw_text": "000",
+          "bounding_box": {
+            "x": 1182,
+            "y": 2927,
+            "width": 73,
+            "height": 20,
+            "page": 1
+          },
+          "confidence": 0.9,
+          "pattern_name": "Triple_Digit",
+          "page": 1,
+          "context": [
+            "7.000"
+          ],
+          "metadata": {
+            "priority": 3
+          },
+          "score": 0.8871428571428571,
+          "score_breakdown": {
+            "base": 0.9,
+            "shape": 0.0,
+            "density": -0.02,
+            "priority": 0.007142857142857143
+          },
+          "rank": 107,
+          "is_valid": true,
+          "validation_notes": [],
+          "adjusted_confidence": 0.8871428571428571
+        }
+      ],
+      "confidence": 0.7871428571428571,
+      "evidence": {},
+      "bounding_box": {
+        "x": 1182,
+        "y": 2927,
+        "width": 73,
+        "height": 20,
+        "page": 1
+      },
+      "page": 1
+    },
+    {
+      "entity_id": "160d51bc-dd82-4b1e-84dc-afc944d736df",
+      "semantic_role": "UNKNOWN",
+      "party_role": null,
+      "value": "279",
+      "candidates": [
+        {
+          "candidate_id": "a82e3a65-1476-43a2-97f1-1a5af34f1a33",
+          "candidate_type": "QUANTITY",
+          "value": "279",
+          "raw_text": "279",
+          "bounding_box": {
+            "x": 1118,
+            "y": 731,
+            "width": 90,
+            "height": 21,
+            "page": 2
+          },
+          "confidence": 0.9,
+          "pattern_name": "Triple_Digit",
+          "page": 2,
+          "context": [
+            "279.68"
+          ],
+          "metadata": {
+            "priority": 3
+          },
+          "score": 0.8871428571428571,
+          "score_breakdown": {
+            "base": 0.9,
+            "shape": 0.0,
+            "density": -0.02,
+            "priority": 0.007142857142857143
+          },
+          "rank": 108,
+          "is_valid": true,
+          "validation_notes": [
+            "page_penalty: -0.03"
+          ],
+          "adjusted_confidence": 0.8571428571428571
+        }
+      ],
+      "confidence": 0.7571428571428571,
+      "evidence": {},
+      "bounding_box": {
+        "x": 1118,
+        "y": 731,
+        "width": 90,
+        "height": 21,
+        "page": 2
+      },
+      "page": 2
+    },
+    {
+      "entity_id": "73c113f1-d2ea-41f1-814f-e3dd2871a1f2",
+      "semantic_role": "UNKNOWN",
+      "party_role": null,
+      "value": "559",
+      "candidates": [
+        {
+          "candidate_id": "878dbc3b-d4b8-4479-9513-c0d70b660ff2",
+          "candidate_type": "QUANTITY",
+          "value": "559",
+          "raw_text": "559",
+          "bounding_box": {
+            "x": 2196,
+            "y": 720,
+            "width": 89,
+            "height": 20,
+            "page": 2
+          },
+          "confidence": 0.9,
+          "pattern_name": "Triple_Digit",
+          "page": 2,
+          "context": [
+            "559.36"
+          ],
+          "metadata": {
+            "priority": 3
+          },
+          "score": 0.8871428571428571,
+          "score_breakdown": {
+            "base": 0.9,
+            "shape": 0.0,
+            "density": -0.02,
+            "priority": 0.007142857142857143
+          },
+          "rank": 110,
+          "is_valid": true,
+          "validation_notes": [
+            "page_penalty: -0.03"
+          ],
+          "adjusted_confidence": 0.8571428571428571
+        }
+      ],
+      "confidence": 0.7571428571428571,
+      "evidence": {},
+      "bounding_box": {
+        "x": 2196,
+        "y": 720,
+        "width": 89,
+        "height": 20,
+        "page": 2
+      },
+      "page": 2
+    },
+    {
+      "entity_id": "ae375fd2-87b9-4cf6-9121-bb014d0baf00",
+      "semantic_role": "UNKNOWN",
+      "party_role": null,
+      "value": "449",
+      "candidates": [
+        {
+          "candidate_id": "b146bdbb-d2e1-4cd3-83cc-2aa16d8e74d1",
+          "candidate_type": "QUANTITY",
+          "value": "449",
+          "raw_text": "449",
+          "bounding_box": {
+            "x": 1555,
+            "y": 2564,
+            "width": 115,
+            "height": 23,
+            "page": 1
+          },
+          "confidence": 0.9,
+          "pattern_name": "Triple_Digit",
+          "page": 1,
+          "context": [
+            "2,449.15"
+          ],
+          "metadata": {
+            "priority": 3
+          },
+          "score": 0.8671428571428572,
+          "score_breakdown": {
+            "base": 0.9,
+            "shape": 0.0,
+            "density": -0.04,
+            "priority": 0.007142857142857143
+          },
+          "rank": 114,
+          "is_valid": true,
+          "validation_notes": [],
+          "adjusted_confidence": 0.8671428571428572
+        }
+      ],
+      "confidence": 0.7671428571428572,
+      "evidence": {},
+      "bounding_box": {
+        "x": 1555,
+        "y": 2564,
+        "width": 115,
+        "height": 23,
+        "page": 1
+      },
+      "page": 1
+    },
+    {
+      "entity_id": "ded3c481-8c6b-41df-9082-79aaeeda0b78",
+      "semantic_role": "UNKNOWN",
+      "party_role": null,
+      "value": "890",
+      "candidates": [
+        {
+          "candidate_id": "71221673-0f9b-4ab4-ad32-a77649c1a531",
+          "candidate_type": "QUANTITY",
+          "value": "890",
+          "raw_text": "890",
+          "bounding_box": {
+            "x": 2169,
+            "y": 2564,
+            "width": 115,
+            "height": 23,
+            "page": 1
+          },
+          "confidence": 0.9,
+          "pattern_name": "Triple_Digit",
+          "page": 1,
+          "context": [
+            "2,890.00"
+          ],
+          "metadata": {
+            "priority": 3
+          },
+          "score": 0.8671428571428572,
+          "score_breakdown": {
+            "base": 0.9,
+            "shape": 0.0,
+            "density": -0.04,
+            "priority": 0.007142857142857143
+          },
+          "rank": 115,
+          "is_valid": true,
+          "validation_notes": [],
+          "adjusted_confidence": 0.8671428571428572
+        }
+      ],
+      "confidence": 0.7671428571428572,
+      "evidence": {},
+      "bounding_box": {
+        "x": 2169,
+        "y": 2564,
+        "width": 115,
+        "height": 23,
+        "page": 1
+      },
+      "page": 1
+    },
+    {
+      "entity_id": "a031ecbe-7001-4a59-bbb7-13ea67a5164a",
+      "semantic_role": "UNKNOWN",
+      "party_role": null,
+      "value": "107",
+      "candidates": [
+        {
+          "candidate_id": "1d1b5ae3-81c5-4cb5-9f80-682f0887b2fd",
+          "candidate_type": "QUANTITY",
+          "value": "107",
+          "raw_text": "107",
+          "bounding_box": {
+            "x": 2169,
+            "y": 619,
+            "width": 116,
+            "height": 23,
+            "page": 2
+          },
+          "confidence": 0.9,
+          "pattern_name": "Triple_Digit",
+          "page": 2,
+          "context": [
+            "3,107.64"
+          ],
+          "metadata": {
+            "priority": 3
+          },
+          "score": 0.8671428571428572,
+          "score_breakdown": {
+            "base": 0.9,
+            "shape": 0.0,
+            "density": -0.04,
+            "priority": 0.007142857142857143
+          },
+          "rank": 116,
+          "is_valid": true,
+          "validation_notes": [
+            "page_penalty: -0.03"
+          ],
+          "adjusted_confidence": 0.8371428571428572
+        }
+      ],
+      "confidence": 0.7371428571428572,
+      "evidence": {},
+      "bounding_box": {
+        "x": 2169,
+        "y": 619,
+        "width": 116,
+        "height": 23,
+        "page": 2
+      },
+      "page": 2
+    },
+    {
+      "entity_id": "51abe449-1bce-4fc5-bd7f-fe34c1ec9ba9",
+      "semantic_role": "UNKNOWN",
+      "party_role": null,
+      "value": "667",
+      "candidates": [
+        {
+          "candidate_id": "eb47c66d-7b43-4818-9d96-be20ee62a5e6",
+          "candidate_type": "QUANTITY",
+          "value": "667",
+          "raw_text": "667",
+          "bounding_box": {
+            "x": 2158,
+            "y": 822,
+            "width": 129,
+            "height": 25,
+            "page": 2
+          },
+          "confidence": 0.9,
+          "pattern_name": "Triple_Digit",
+          "page": 2,
+          "context": [
+            "3,667.00"
+          ],
+          "metadata": {
+            "priority": 3
+          },
+          "score": 0.8671428571428572,
+          "score_breakdown": {
+            "base": 0.9,
+            "shape": 0.0,
+            "density": -0.04,
+            "priority": 0.007142857142857143
+          },
+          "rank": 117,
+          "is_valid": true,
+          "validation_notes": [
+            "page_penalty: -0.03"
+          ],
+          "adjusted_confidence": 0.8371428571428572
+        }
+      ],
+      "confidence": 0.7371428571428572,
+      "evidence": {},
+      "bounding_box": {
+        "x": 2158,
+        "y": 822,
+        "width": 129,
+        "height": 25,
+        "page": 2
+      },
+      "page": 2
+    },
+    {
+      "entity_id": "fb0ad11c-c1b0-4425-8d50-55addf2bd262",
+      "semantic_role": "UNKNOWN",
+      "party_role": null,
+      "value": "22",
+      "candidates": [
+        {
+          "candidate_id": "0adb88e5-1026-4ba1-b8d1-9b6f536cb967",
+          "candidate_type": "QUANTITY",
+          "value": "22",
+          "raw_text": "22",
+          "bounding_box": {
+            "x": 1469,
+            "y": 865,
+            "width": 245,
+            "height": 34,
+            "page": 1
+          },
+          "confidence": 0.85,
+          "pattern_name": "Double_Digit",
+          "page": 1,
+          "context": [
+            "22/11/2023"
+          ],
+          "metadata": {
+            "priority": 3
+          },
+          "score": 0.8671428571428571,
+          "score_breakdown": {
+            "base": 0.85,
+            "shape": 0.03,
+            "density": -0.02,
+            "priority": 0.007142857142857143
+          },
+          "rank": 118,
+          "is_valid": true,
+          "validation_notes": [],
+          "adjusted_confidence": 0.8671428571428571
+        }
+      ],
+      "confidence": 0.7671428571428571,
+      "evidence": {},
+      "bounding_box": {
+        "x": 1469,
+        "y": 865,
+        "width": 245,
+        "height": 34,
+        "page": 1
+      },
+      "page": 1
+    },
+    {
+      "entity_id": "f219b1cf-3a86-4605-8710-e2ed25d4eea0",
+      "semantic_role": "UNKNOWN",
+      "party_role": null,
+      "value": "11",
+      "candidates": [
+        {
+          "candidate_id": "c7768a1e-3fcb-421c-92e3-e0383db0784a",
+          "candidate_type": "QUANTITY",
+          "value": "11",
+          "raw_text": "11",
+          "bounding_box": {
+            "x": 1469,
+            "y": 865,
+            "width": 245,
+            "height": 34,
+            "page": 1
+          },
+          "confidence": 0.85,
+          "pattern_name": "Double_Digit",
+          "page": 1,
+          "context": [
+            "22/11/2023"
+          ],
+          "metadata": {
+            "priority": 3
+          },
+          "score": 0.8671428571428571,
+          "score_breakdown": {
+            "base": 0.85,
+            "shape": 0.03,
+            "density": -0.02,
+            "priority": 0.007142857142857143
+          },
+          "rank": 119,
+          "is_valid": true,
+          "validation_notes": [],
+          "adjusted_confidence": 0.8671428571428571
+        }
+      ],
+      "confidence": 0.7671428571428571,
+      "evidence": {},
+      "bounding_box": {
+        "x": 1469,
+        "y": 865,
+        "width": 245,
+        "height": 34,
+        "page": 1
+      },
+      "page": 1
+    },
+    {
+      "entity_id": "708fff74-07c3-4667-adec-f7ed707f9ed6",
+      "semantic_role": "UNKNOWN",
+      "party_role": null,
+      "value": "227",
+      "candidates": [
+        {
+          "candidate_id": "38f46894-f771-4e60-bfe9-b0b0cf7a1196",
+          "candidate_type": "QUANTITY",
+          "value": "227",
+          "raw_text": "227",
+          "bounding_box": {
+            "x": 934,
+            "y": 2302,
+            "width": 157,
+            "height": 20,
+            "page": 1
+          },
+          "confidence": 0.75,
+          "pattern_name": "Triple_Digit",
+          "page": 1,
+          "context": [
+            "227.970000"
+          ],
+          "metadata": {
+            "priority": 3
+          },
+          "score": 0.7571428571428571,
+          "score_breakdown": {
+            "base": 0.75,
+            "shape": 0.0,
+            "density": 0.0,
+            "priority": 0.007142857142857143
+          },
+          "rank": 130,
+          "is_valid": true,
+          "validation_notes": [],
+          "adjusted_confidence": 0.7571428571428571
+        }
+      ],
+      "confidence": 0.6571428571428571,
+      "evidence": {},
+      "bounding_box": {
+        "x": 934,
+        "y": 2302,
+        "width": 157,
+        "height": 20,
+        "page": 1
+      },
+      "page": 1
+    },
+    {
+      "entity_id": "cce64456-e0f8-455b-a0c2-98c3698d9af1",
+      "semantic_role": "UNKNOWN",
+      "party_role": null,
+      "value": "97",
+      "candidates": [
+        {
+          "candidate_id": "97b12adc-7260-4398-aba9-a477e23a3160",
+          "candidate_type": "QUANTITY",
+          "value": "97",
+          "raw_text": "97",
+          "bounding_box": {
+            "x": 1582,
+            "y": 2302,
+            "width": 89,
+            "height": 20,
+            "page": 1
+          },
+          "confidence": 0.66,
+          "pattern_name": "Double_Digit",
+          "page": 1,
+          "context": [
+            "227.97"
+          ],
+          "metadata": {
+            "priority": 3
+          },
+          "score": 0.6771428571428572,
+          "score_breakdown": {
+            "base": 0.66,
+            "shape": 0.03,
+            "density": -0.02,
+            "priority": 0.007142857142857143
+          },
+          "rank": 132,
+          "is_valid": true,
+          "validation_notes": [],
+          "adjusted_confidence": 0.6771428571428572
+        }
+      ],
+      "confidence": 0.5771428571428572,
+      "evidence": {},
+      "bounding_box": {
+        "x": 1582,
+        "y": 2302,
+        "width": 89,
+        "height": 20,
+        "page": 1
+      },
+      "page": 1
+    },
+    {
+      "entity_id": "1fa33a8a-36c1-4d7b-8ed0-74f28de24492",
+      "semantic_role": "UNKNOWN",
+      "party_role": null,
+      "value": "98",
+      "candidates": [
+        {
+          "candidate_id": "6641046a-d96d-4d98-99d1-b87b48500a97",
+          "candidate_type": "QUANTITY",
+          "value": "98",
+          "raw_text": "98",
+          "bounding_box": {
+            "x": 1789,
+            "y": 1558,
+            "width": 56,
+            "height": 20,
+            "page": 1
+          },
+          "confidence": 0.52,
+          "pattern_name": "Double_Digit",
+          "page": 1,
+          "context": [
+            "2.98"
+          ],
+          "metadata": {
+            "priority": 3
+          },
+          "score": 0.5371428571428571,
+          "score_breakdown": {
+            "base": 0.52,
+            "shape": 0.03,
+            "density": -0.02,
+            "priority": 0.007142857142857143
+          },
+          "rank": 137,
+          "is_valid": true,
+          "validation_notes": [],
+          "adjusted_confidence": 0.5371428571428571
+        }
+      ],
+      "confidence": 0.43714285714285717,
+      "evidence": {},
+      "bounding_box": {
+        "x": 1789,
+        "y": 1558,
+        "width": 56,
+        "height": 20,
+        "page": 1
+      },
+      "page": 1
+    }
+  ],
+  "tables": [],
+  "metadata": {
+    "job_id": "cad83e13-a37b-43d4-8ba7-d9682be043e0",
+    "pipeline_version": "1.0.0",
+    "processing_timestamp": "2026-01-12T20:04:25.953497",
+    "total_entities": 114,
+    "entity_breakdown": {
+      "UNKNOWN": 77,
+      "TOTAL": 29,
+      "INVOICE_NUMBER": 2,
+      "PO_NUMBER": 1,
+      "TAX_AMOUNT": 5
+    },
+    "parties_detected": {
+      "seller": false,
+      "buyer": false
+    }
+  }
+}

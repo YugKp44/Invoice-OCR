@@ -1,21 +1,25 @@
 """
-Validation Module - Constraint-Based Candidate Validation
+Validation Module - Soft Constraint-Based Candidate Validation
 
-This module has FINAL AUTHORITY over field selection.
-Applies constraint-based validation to filter and adjust candidates.
+This module applies SOFT constraints to candidates.
+Hard rejection is minimized - most candidates remain in the pool
+for ranking-based selection to decide.
 
 Phase 1 Constraints:
-    - Format validity (type-specific shape rules)
+    - Format validity (type-specific shape rules) - soft flag, not rejection
     - Deduplication (remove exact duplicates)
-    - Arithmetic consistency (amount sanity checks)
+    - Arithmetic consistency (amount sanity checks) - boost, not reject
 
 Phase 2 Constraints:
-    - Statistical outlier detection
-    - Positional consistency
-    - Cross-page stability
+    - Statistical outlier detection - penalty, not rejection
+    - Positional consistency - penalty, not rejection
+    - Cross-page stability - penalty, not rejection
     - Confidence calibration
 
-Principle: Missing > Wrong
+Principle: 
+    - Never hard-reject header line candidates
+    - Soft penalties instead of hard rejections
+    - Final selection happens in selection.py
 """
 
 import re
@@ -195,8 +199,10 @@ def _phase2_validation(
         # Clamp confidence
         adjusted_conf = max(0.1, min(0.95, adjusted_conf))
         
-        # Mark as invalid if confidence drops too low
-        is_valid = candidate.is_valid and adjusted_conf >= 0.3
+        # SOFT VALIDATION: Don't hard-reject based on confidence alone
+        # Let the selection module handle final gating
+        # Only mark invalid for truly catastrophic format failures
+        is_valid = candidate.is_valid  # Preserve original validity, don't add confidence gate
         
         if not is_valid and candidate.is_valid:
             notes.append("rejected: confidence_too_low")
