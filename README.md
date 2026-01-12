@@ -9,6 +9,40 @@ This pipeline processes documents (PDFs, images) to extract structured data usin
 - **Deterministic processing** (reproducible results)
 - **In-memory execution** (no intermediate file I/O)
 
+## Prerequisites
+
+### Tesseract OCR
+
+This pipeline requires **Tesseract OCR** to be installed on your system.
+
+**Windows:**
+```bash
+# Using winget
+winget install UB-Mannheim.TesseractOCR
+
+# Or download from: https://github.com/UB-Mannheim/tesseract/wiki
+```
+
+**Linux (Ubuntu/Debian):**
+```bash
+sudo apt install tesseract-ocr
+```
+
+**macOS:**
+```bash
+brew install tesseract
+```
+
+After installation, ensure Tesseract is in your PATH:
+```bash
+tesseract --version
+```
+
+If not in PATH (Windows), add `C:\Program Files\Tesseract-OCR` to your system PATH, or set it temporarily:
+```powershell
+$env:PATH = "C:\Program Files\Tesseract-OCR;$env:PATH"
+```
+
 ## Directory Structure
 
 ```
@@ -29,6 +63,10 @@ ocr_pipeline/
 │
 ├── example.py           # Usage examples
 │
+├── tests/               # Test PDF files
+│
+├── output/              # JSON output directory
+│
 └── utils/
     ├── __init__.py
     ├── geometry.py      # Bounding box operations
@@ -38,7 +76,42 @@ ocr_pipeline/
 
 ## Quick Start
 
-### Basic Usage
+### Important: Package Structure
+
+This package uses relative imports, so it must be run as a Python module from the **parent directory** of the `ocr_pipeline` folder.
+
+**Setup:**
+```bash
+# Create proper package structure
+mkdir my_project
+cd my_project
+# Clone or copy this repository as 'ocr_pipeline' folder
+git clone <repo-url> ocr_pipeline
+```
+
+### Command Line Usage
+
+```bash
+# Run from the PARENT directory of ocr_pipeline
+cd my_project
+
+# Basic usage
+python -m ocr_pipeline.pipeline path/to/invoice.pdf
+
+# With debug output
+python -m ocr_pipeline.pipeline path/to/invoice.pdf --debug
+
+# Save to file
+python -m ocr_pipeline.pipeline path/to/invoice.pdf -o output/result.json
+
+# Full tracing
+python -m ocr_pipeline.pipeline path/to/invoice.pdf --debug --trace-rejections --trace-decisions
+
+# Example with test files
+python -m ocr_pipeline.pipeline ocr_pipeline/tests/invoice_1813663.pdf -o ocr_pipeline/output/invoice_1813663.json --debug
+```
+
+### Python API Usage
 
 ```python
 from ocr_pipeline import run_pipeline
@@ -60,22 +133,6 @@ config = PipelineConfig(
 )
 
 result = run_pipeline("invoice.pdf", config)
-```
-
-### Command Line
-
-```bash
-# Basic usage
-python -m ocr_pipeline.pipeline invoice.pdf
-
-# With debug output
-python -m ocr_pipeline.pipeline invoice.pdf --debug
-
-# Save to file
-python -m ocr_pipeline.pipeline invoice.pdf -o output.json
-
-# Full tracing
-python -m ocr_pipeline.pipeline invoice.pdf --debug --trace-rejections --trace-decisions
 ```
 
 ## Pipeline Flow
@@ -232,6 +289,11 @@ With `dump_intermediates=True`, files are saved:
 pytesseract>=0.3.10
 Pillow>=9.0.0
 pymupdf>=1.21.0  # or pdf2image
+```
+
+**Install Python dependencies:**
+```bash
+pip install pytesseract Pillow pymupdf
 ```
 
 ## Principles
